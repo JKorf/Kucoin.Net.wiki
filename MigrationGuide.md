@@ -5,7 +5,13 @@ In this document most changes will be described. If you have any other questions
 ### Client options
 *V3*
 ````C#
-TODO
+var kucoinClient = new KucoinClient(new KucoinClientOptions
+{
+	LogLevel = LogLevel.Trace,
+	HttpClient = httpClient,
+	ApiCredentials = new KucoinApiCredentials("SPOT-API-KEY", "SPOT-API-SECRET", "SPOT-API-PASSPHRASE"),
+	FuturesApiCredentials = new KucoinApiCredentials("FUTURES-API-KEY", "FUTURES-API-SECRET", "FUTURES-API-PASSPHRASE")
+});
 ````
 
 *V4*
@@ -13,21 +19,33 @@ TODO
 var kucoinClient = new KucoinClient(new KucoinClientOptions()
 {
 	LogLevel = LogLevel.Trace,
+	HttpClient = httpClient,
 	SpotApiOptions = new KucoinRestApiClientOptions
 	{
-		ApiCredentials = new KucoinApiCredentials("API-KEY", "API-SECRET", "API-PASSPHRASE")
+		ApiCredentials = new KucoinApiCredentials("SPOT-API-KEY", "SPOT-API-SECRET", "SPOT-API-PASSPHRASE")
 	},
 	FuturesApiOptions = new KucoinRestApiClientOptions
 	{
-		ApiCredentials = new KucoinApiCredentials("API-KEY", "API-SECRET", "API-PASSPHRASE")
+		ApiCredentials = new KucoinApiCredentials("FUTURES-API-KEY", "FUTURES-API-SECRET", "FUTURES-API-PASSPHRASE")
 	},
 });
 ````
 
 ### Client structure
+Version 4 splits both spot and futures rest API into 3 topics, `Account`, `ExchangeData` and `Trading`, and adds the `Api` post fix to the sub client. More info on this can be found on the [CryptoExchange.Net wiki](https://github.com/JKorf/CryptoExchange.Net/wiki/Clients). 
+This means that all calls will have changed from for example `client.Spot.GetTickersAsync()` to `client.SpotApi.ExchangeData.GetTickersAsync()`.  
+For the socket client only the sub client name has changed to have a `Streams` postfix: `socketClient.SpotStreams.Subscribe`.
+
 *V3*
 ````C#
-TODO
+ var accounts = await kucoinClient.Spot.GetAccountsAsync();
+var withdrawals = await kucoinClient.Spot.GetWithdrawalsAsync();
+
+var tickers = await kucoinClient.Spot.GetTickersAsync();
+var symbols = await kucoinClient.Spot.GetSymbolsAsync();
+
+var order = await kucoinClient.Spot.PlaceOrderAsync();
+var trades = await kucoinClient.Spot.GetUserTradesAsync();
 ````
 
 *V4*  
@@ -51,9 +69,10 @@ var trades = await kucoinClient.SpotApi.Trading.GetUserTradesAsync();
 
 ### Definitions
 Some names have been changed to a common definition. This includes where the name is part of a bigger name  
-`Currency` -> `Asset`, includes `BaseCurreny` -> `BaseAsset`, `SettlementCurrency` -> `SettlementAsset`, etc  
+`Currency` -> `Asset`, includes `BaseCurreny` -> `BaseAsset`, `SettlementCurrency` -> `SettlementAsset`, `GetCurrenciesAsync()` -> `GetAssetsAsync()` etc  
 `Size/Amount` -> `Quantity`, includes `WithdrawMinSize` -> `WithdrawMinQuantity`  
 `Open/High/Low/Close` -> `OpenPrice/HighPrice/LowPrice/ClosePrice`  
+`kline.StartTime` -> `kline.OpenTime`  
 `BestAsk/BestBid` -> `BestAskPrice/BestBidPrice`  
 `VolumeValue` -> `QuoteVolume`  
 `DealQuantity`  -> `QuantityFilled`  
@@ -62,3 +81,46 @@ Some names have been changed to a common definition. This includes where the nam
 Some names have slightly changed to be consistent across different libraries   
 `RemainingQuantity` -> `QuantityRemaining`  
 `OrderId` -> `Id` (on a `KucoinOrder` model)  
+
+### Changed methods
+The spot PlaceOrderAsync call has had the price and quantity parameter swapped(!) and has been changed to make the clientOrderId optional, and ordering the parameters to be the same as for the PlaceOrderAsync calls in other libraries:  
+*V3*  
+````C#
+Task<WebCallResult<KucoinNewOrder>> PlaceOrderAsync(
+            string symbol,
+            string clientOrderId,
+            KucoinOrderSide side,
+            KucoinNewOrderType type,
+            decimal? price = null,    // <-- 
+            decimal? quantity = null, // <--
+            decimal? funds = null,
+            KucoinTimeInForce? timeInForce = null,
+            TimeSpan? cancelAfter = null,
+            bool? postOnly = null,
+            bool? hidden = null,
+            bool? iceBerg = null,
+            decimal? visibleIceBergSize = null,
+            string? remark = null,
+            KucoinSelfTradePrevention? selfTradePrevention = null,
+            CancellationToken ct = default);
+````
+*V4*  
+````C#
+public async Task<WebCallResult<KucoinNewOrder>> PlaceOrderAsync(
+            string symbol,
+            OrderSide side,
+            NewOrderType type,
+            decimal? quantity = null,   // <-- 
+            decimal? price = null,      // <-- 
+            decimal? quoteQuantity = null,
+            TimeInForce? timeInForce = null,
+            TimeSpan? cancelAfter = null,
+            bool? postOnly = null,
+            bool? hidden = null,
+            bool? iceBerg = null,
+            decimal? visibleIceBergSize = null,
+            string? remark = null,
+            string? clientOrderId = null,
+            SelfTradePrevention? selfTradePrevention = null,
+            CancellationToken ct = default);
+````
