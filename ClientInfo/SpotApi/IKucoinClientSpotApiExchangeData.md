@@ -6,31 +6,6 @@
 
 <details>
 <summary>
-<b>decimal>>> GetFiatPricesAsync</b>
-</summary>
-<p>
-
-```C#  
-Task<WebCallResult<Dictionary<string, decimal>>> GetFiatPricesAsync([Optional] string? fiatBase, [Optional] IEnumerable<string>? assets, [Optional] CancellationToken ct);  
-```  
-
-|Parameter|Description|
-|---|---|
-|`fiatBase`|The three letter code of the fiat to convert to. Defaults to USD|
-|`assets`|The assets to get price for. Defaults to all|
-|`ct`|Cancellation token|
-
-*Gets a list of prices for all*  
-
-[https://docs.kucoin.com/#get-fiat-price](https://docs.kucoin.com/#get-fiat-price)  
-
-</p>
-</details>
-
-***
-
-<details>
-<summary>
 <b>Get24HourStatsAsync</b>
 </summary>
 <p>
@@ -143,6 +118,31 @@ Task<WebCallResult<IEnumerable<KucoinAsset>>> GetAssetsAsync([Optional] Cancella
 *Gets a list of supported currencies*  
 
 [https://docs.kucoin.com/#get-currencies](https://docs.kucoin.com/#get-currencies)  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>GetFiatPricesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<WebCallResult<Dictionary<string, decimal>>> GetFiatPricesAsync([Optional] string? fiatBase, [Optional] IEnumerable<string>? assets, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`fiatBase`|The three letter code of the fiat to convert to. Defaults to USD|
+|`assets`|The assets to get price for. Defaults to all|
+|`ct`|Cancellation token|
+
+*Gets a list of prices for all*  
+
+[https://docs.kucoin.com/#get-fiat-price](https://docs.kucoin.com/#get-fiat-price)  
 
 </p>
 </details>
