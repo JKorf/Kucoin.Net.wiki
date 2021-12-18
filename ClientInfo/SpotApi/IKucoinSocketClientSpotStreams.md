@@ -1,0 +1,561 @@
+### IKucoinSocketClientSpotStreams
+*Spot streams*
+  
+
+***
+
+<details>
+<summary>
+<b>SubscribeToAggregatedOrderBookUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToAggregatedOrderBookUpdatesAsync(string symbol, Action<DataEvent<KucoinStreamOrderBook>> onData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`symbol`|The symbol to subscribe on|
+|`onData`|The data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*Subscribe to aggregated order book updates*  
+
+[https://docs.kucoin.com/#level-2-market-data](https://docs.kucoin.com/#level-2-market-data)  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToAggregatedOrderBookUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToAggregatedOrderBookUpdatesAsync(IEnumerable<string> symbols, Action<DataEvent<KucoinStreamOrderBook>> onData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`symbols`|The symbols to subscribe on|
+|`onData`|The data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*Subscribe to aggregated order book updates*  
+
+[https://docs.kucoin.com/#level-2-market-data](https://docs.kucoin.com/#level-2-market-data)  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToAllTickerUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToAllTickerUpdatesAsync(Action<DataEvent<KucoinStreamTick>> onData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`onData`|The data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*Subscribe to updates for all symbol tickers*  
+
+[https://docs.kucoin.com/#all-symbols-ticker](https://docs.kucoin.com/#all-symbols-ticker)  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToBalanceUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToBalanceUpdatesAsync(Action<DataEvent<KucoinBalanceUpdate>> onBalanceChange, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`onBalanceChange`|The data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*Subscribe to balance updates*  
+
+[https://docs.kucoin.com/#account-balance-notice](https://docs.kucoin.com/#account-balance-notice)  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToFundingBookUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToFundingBookUpdatesAsync(string currency, Action<DataEvent<KucoinStreamFundingBookUpdate>> onData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`currency`|Currencies to subscribe|
+|`onData`|Data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*Subscribe to funding book updates*  
+
+[https://docs.kucoin.com/#order-book-change](https://docs.kucoin.com/#order-book-change)  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToFundingBookUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToFundingBookUpdatesAsync(IEnumerable<string> currencies, Action<DataEvent<KucoinStreamFundingBookUpdate>> onData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`currencies`|Currencies to subscribe|
+|`onData`|Data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*Subscribe to funding book updates*  
+
+[https://docs.kucoin.com/#order-book-change](https://docs.kucoin.com/#order-book-change)  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToIndexPriceUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToIndexPriceUpdatesAsync(string symbol, Action<DataEvent<KucoinStreamIndicatorPrice>> onData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`symbol`|The symbol to subscribe|
+|`onData`|Data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*Subscribe to index price updates*  
+
+[https://docs.kucoin.com/#index-price](https://docs.kucoin.com/#index-price)  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToIndexPriceUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToIndexPriceUpdatesAsync(IEnumerable<string> symbols, Action<DataEvent<KucoinStreamIndicatorPrice>> onData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`symbols`|The symbols to subscribe|
+|`onData`|Data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*Subscribe to index price updates*  
+
+[https://docs.kucoin.com/#index-price](https://docs.kucoin.com/#index-price)  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToKlineUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToKlineUpdatesAsync(string symbol, KlineInterval interval, Action<DataEvent<KucoinStreamCandle>> onData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`symbol`|Symbol to subscribe|
+|`interval`|Interval of the klines|
+|`onData`|Data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*Subscribe to kline updates*  
+
+[https://docs.kucoin.com/#klines](https://docs.kucoin.com/#klines)  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToMarkPriceUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToMarkPriceUpdatesAsync(string symbol, Action<DataEvent<KucoinStreamIndicatorPrice>> onData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`symbol`|The symbol to subscribe|
+|`onData`|Data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*Subscribe to mark price updates*  
+
+[https://docs.kucoin.com/#mark-price](https://docs.kucoin.com/#mark-price)  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToMarkPriceUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToMarkPriceUpdatesAsync(IEnumerable<string> symbols, Action<DataEvent<KucoinStreamIndicatorPrice>> onData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`symbols`|The symbols to subscribe|
+|`onData`|Data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*Subscribe to mark price updates*  
+
+[https://docs.kucoin.com/#mark-price](https://docs.kucoin.com/#mark-price)  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToMatchEngineUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToMatchEngineUpdatesAsync(string symbol, Action<DataEvent<KucoinStreamMatchEngineUpdate>> onData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`symbol`|The symbol to subscribe on|
+|`onData`|The data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*<para>Subscribe to match engine updates. There are different update types with classes derived from <see cref="KucoinStreamOrderBaseUpdate" /></para>*  
+*<para><see cref="KucoinStreamMatchEngineUpdate" />: A valid order is received by the matching engine</para>*  
+*<para><see cref="KucoinStreamMatchEngineOpenUpdate" />: A limit order is opened on the order book</para>*  
+*<para><see cref="KucoinStreamMatchEngineDoneUpdate" />: An order is no longer on the order book</para>*  
+*<para><see cref="KucoinStreamMatchEngineMatchUpdate" />: An order is matched with another order</para>*  
+*<para><see cref="KucoinStreamMatchEngineChangeUpdate" />: An order is changed (decreased) in quantity</para>*  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToMatchEngineUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToMatchEngineUpdatesAsync(IEnumerable<string> symbols, Action<DataEvent<KucoinStreamMatchEngineUpdate>> onData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`symbols`|The symbols to subscribe on|
+|`onData`|The data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*<para>Subscribe to match engine updates. There are different update types with classes derived from <see cref="KucoinStreamOrderBaseUpdate" /></para>*  
+*<para><see cref="KucoinStreamMatchEngineUpdate" />: A valid order is received by the matching engine</para>*  
+*<para><see cref="KucoinStreamMatchEngineOpenUpdate" />: A limit order is opened on the order book</para>*  
+*<para><see cref="KucoinStreamMatchEngineDoneUpdate" />: An order is no longer on the order book</para>*  
+*<para><see cref="KucoinStreamMatchEngineMatchUpdate" />: An order is matched with another order</para>*  
+*<para><see cref="KucoinStreamMatchEngineChangeUpdate" />: An order is changed (decreased) in quantity</para>*  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToOrderBookUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToOrderBookUpdatesAsync(string symbol, int limit, Action<DataEvent<KucoinStreamOrderBookChanged>> onData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`symbol`|The symbol to subscribe|
+|`limit`|The amount of levels to receive, either 5 or 50|
+|`onData`|Data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*Subscribe to full order book updates*  
+
+[https://docs.kucoin.com/#level2-5-best-ask-bid-orders](https://docs.kucoin.com/#level2-5-best-ask-bid-orders)  
+[https://docs.kucoin.com/#level2-50-best-ask-bid-orders](https://docs.kucoin.com/#level2-50-best-ask-bid-orders)  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToOrderBookUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToOrderBookUpdatesAsync(IEnumerable<string> symbols, int limit, Action<DataEvent<KucoinStreamOrderBookChanged>> onData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`symbols`|The symbols to subscribe|
+|`limit`|The amount of levels to receive, either 5 or 50|
+|`onData`|Data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*Subscribe to full order book updates*  
+
+[https://docs.kucoin.com/#level2-5-best-ask-bid-orders](https://docs.kucoin.com/#level2-5-best-ask-bid-orders)  
+[https://docs.kucoin.com/#level2-50-best-ask-bid-orders](https://docs.kucoin.com/#level2-50-best-ask-bid-orders)  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToOrderUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToOrderUpdatesAsync(Action<DataEvent<KucoinStreamOrderBaseUpdate>> onOrderData, Action<DataEvent<KucoinStreamOrderMatchUpdate>> onTradeData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`onOrderData`|Data handler for order updates|
+|`onTradeData`|Data handler for trade updates|
+|`ct`|Cancellation token for closing this subscription|
+
+*Subscribe to order updates for your own orders*  
+
+[https://docs.kucoin.com/#private-order-change-events](https://docs.kucoin.com/#private-order-change-events)  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToSnapshotUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToSnapshotUpdatesAsync(string symbolOrMarket, Action<DataEvent<KucoinStreamSnapshot>> onData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`symbolOrMarket`|The symbol (ie KCS-BTC) or market (ie BTC) to subscribe on|
+|`onData`|The data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*Subscribe to updates for symbol or market snapshots*  
+
+[https://docs.kucoin.com/#symbol-snapshot](https://docs.kucoin.com/#symbol-snapshot)  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToSnapshotUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToSnapshotUpdatesAsync(IEnumerable<string> symbolOrMarkets, Action<DataEvent<KucoinStreamSnapshot>> onData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`symbolOrMarkets`|The symbols (ie KCS-BTC) or markets (ie BTC) to subscribe on|
+|`onData`|The data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*Subscribe to updates for symbol or market snapshots*  
+
+[https://docs.kucoin.com/#symbol-snapshot](https://docs.kucoin.com/#symbol-snapshot)  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToStopOrderUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToStopOrderUpdatesAsync(Action<DataEvent<KucoinStreamStopOrderUpdateBase>> onData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`onData`|Data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*Subscribe to updates for stop orders*  
+
+[https://docs.kucoin.com/#margin-order-done-event](https://docs.kucoin.com/#margin-order-done-event)  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToTickerUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToTickerUpdatesAsync(string symbol, Action<DataEvent<KucoinStreamTick>> onData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`symbol`|The symbol to subscribe to|
+|`onData`|The data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*Subscribe to updates for a symbol ticker*  
+
+[https://docs.kucoin.com/#symbol-ticker](https://docs.kucoin.com/#symbol-ticker)  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToTickerUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToTickerUpdatesAsync(IEnumerable<string> symbols, Action<DataEvent<KucoinStreamTick>> onData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`symbols`|The symbols to subscribe to|
+|`onData`|The data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*Subscribe to updates for a symbol ticker*  
+
+[https://docs.kucoin.com/#symbol-ticker](https://docs.kucoin.com/#symbol-ticker)  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>SubscribeToTradeUpdatesAsync</b>
+</summary>
+<p>
+
+```C#  
+Task<CallResult<UpdateSubscription>> SubscribeToTradeUpdatesAsync(string symbol, Action<DataEvent<KucoinStreamMatch>> onData, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`symbol`|The symbol to subscribe on|
+|`onData`|The data handler|
+|`ct`|Cancellation token for closing this subscription|
+
+*Subscribe to trade updates*  
+
+[https://docs.kucoin.com/#match-execution-data](https://docs.kucoin.com/#match-execution-data)  
+
+</p>
+</details>
