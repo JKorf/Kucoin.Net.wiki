@@ -202,6 +202,7 @@ Task<WebCallResult<IEnumerable<string>>> GetMarketsAsync([Optional] Cancellation
 <details>
 <summary>
 <b>GetOrderBookAsync</b>  
+
 </summary>
 <p>
 

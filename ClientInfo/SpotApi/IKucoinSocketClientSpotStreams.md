@@ -281,6 +281,7 @@ Task<CallResult<UpdateSubscription>> SubscribeToMarkPriceUpdatesAsync(IEnumerabl
 <details>
 <summary>
 <b>SubscribeToMatchEngineUpdatesAsync</b>  
+
 </summary>
 <p>
 
@@ -309,6 +310,7 @@ Task<CallResult<UpdateSubscription>> SubscribeToMatchEngineUpdatesAsync(string s
 <details>
 <summary>
 <b>SubscribeToMatchEngineUpdatesAsync</b>  
+
 </summary>
 <p>
 
@@ -339,7 +341,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToMatchEngineUpdatesAsync(IEnumera
 <b>SubscribeToOrderBookUpdatesAsync</b>  
 
 [https://docs.kucoin.com/#level2-5-best-ask-bid-orders](https://docs.kucoin.com/#level2-5-best-ask-bid-orders)  
-
 [https://docs.kucoin.com/#level2-50-best-ask-bid-orders](https://docs.kucoin.com/#level2-50-best-ask-bid-orders)  
 </summary>
 <p>
@@ -367,7 +368,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToOrderBookUpdatesAsync(string sym
 <b>SubscribeToOrderBookUpdatesAsync</b>  
 
 [https://docs.kucoin.com/#level2-5-best-ask-bid-orders](https://docs.kucoin.com/#level2-5-best-ask-bid-orders)  
-
 [https://docs.kucoin.com/#level2-50-best-ask-bid-orders](https://docs.kucoin.com/#level2-50-best-ask-bid-orders)  
 </summary>
 <p>
