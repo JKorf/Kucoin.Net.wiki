@@ -8,7 +8,7 @@
 <summary>
 API documentation
 </summary>
-<p>
+<blockquote>
 
 
 * [IKucoinClient](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClient)  
@@ -20,7 +20,7 @@ API documentation
 <summary>
 FuturesApi
 </summary>
-<p>
+<blockquote>
 
 * [IKucoinClientFuturesApi](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientFuturesApi)  
 
@@ -36,13 +36,13 @@ FuturesApi
 
 * [IKucoinSocketClientFuturesStreams](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinSocketClientFuturesStreams)  
 
-</p>
+</blockquote>
 </details>
 <details>
 <summary>
 SpotApi
 </summary>
-<p>
+<blockquote>
 
 * [IKucoinClientSpotApi](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientSpotApi)  
 
@@ -58,8 +58,8 @@ SpotApi
 
 * [IKucoinSocketClientSpotStreams](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinSocketClientSpotStreams)  
 
-</p>
+</blockquote>
 </details>
 
-</p>
+</blockquote>
 </details>

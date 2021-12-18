@@ -1,4 +1,4 @@
-*[generated documentation]*
+*[generated documentation]*  
 *Spot API endpoints*
   
 ***
