@@ -6,7 +6,8 @@
 
 <details>
 <summary>
-<b>GetAggregatedFullOrderBookAsync</b>
+<b>GetAggregatedFullOrderBookAsync</b>  
+[https://docs.kucoin.center/futures/#get-full-order-book-level-2](https://docs.kucoin.center/futures/#get-full-order-book-level-2)  
 </summary>
 <p>
 
@@ -21,8 +22,6 @@ Task<WebCallResult<KucoinOrderBook>> GetAggregatedFullOrderBookAsync(string symb
 
 *Get the full order book, aggregated by price*  
 
-[https://docs.kucoin.center/futures/#get-full-order-book-level-2](https://docs.kucoin.center/futures/#get-full-order-book-level-2)  
-
 </p>
 </details>
 
@@ -30,7 +29,8 @@ Task<WebCallResult<KucoinOrderBook>> GetAggregatedFullOrderBookAsync(string symb
 
 <details>
 <summary>
-<b>GetAggregatedPartialOrderBookAsync</b>
+<b>GetAggregatedPartialOrderBookAsync</b>  
+[https://docs.kucoin.center/futures/#get-part-order-book-level-2](https://docs.kucoin.center/futures/#get-part-order-book-level-2)  
 </summary>
 <p>
 
@@ -46,8 +46,6 @@ Task<WebCallResult<KucoinOrderBook>> GetAggregatedPartialOrderBookAsync(string s
 
 *Get the partial order book, aggregated by price*  
 
-[https://docs.kucoin.center/futures/#get-part-order-book-level-2](https://docs.kucoin.center/futures/#get-part-order-book-level-2)  
-
 </p>
 </details>
 
@@ -55,7 +53,8 @@ Task<WebCallResult<KucoinOrderBook>> GetAggregatedPartialOrderBookAsync(string s
 
 <details>
 <summary>
-<b>GetContractAsync</b>
+<b>GetContractAsync</b>  
+[https://docs.kucoin.center/futures/#get-order-info-of-the-contract](https://docs.kucoin.center/futures/#get-order-info-of-the-contract)  
 </summary>
 <p>
 
@@ -70,8 +69,6 @@ Task<WebCallResult<KucoinContract>> GetContractAsync(string symbol, [Optional] C
 
 *Get a contract*  
 
-[https://docs.kucoin.center/futures/#get-order-info-of-the-contract](https://docs.kucoin.center/futures/#get-order-info-of-the-contract)  
-
 </p>
 </details>
 
@@ -79,7 +76,8 @@ Task<WebCallResult<KucoinContract>> GetContractAsync(string symbol, [Optional] C
 
 <details>
 <summary>
-<b>GetCurrentFundingRateAsync</b>
+<b>GetCurrentFundingRateAsync</b>  
+[https://docs.kucoin.center/futures/#get-current-funding-rate](https://docs.kucoin.center/futures/#get-current-funding-rate)  
 </summary>
 <p>
 
@@ -94,8 +92,6 @@ Task<WebCallResult<KucoinFundingRate>> GetCurrentFundingRateAsync(string symbol,
 
 *Get the current funding rate*  
 
-[https://docs.kucoin.center/futures/#get-current-funding-rate](https://docs.kucoin.center/futures/#get-current-funding-rate)  
-
 </p>
 </details>
 
@@ -103,7 +99,8 @@ Task<WebCallResult<KucoinFundingRate>> GetCurrentFundingRateAsync(string symbol,
 
 <details>
 <summary>
-<b>GetCurrentMarkPriceAsync</b>
+<b>GetCurrentMarkPriceAsync</b>  
+[https://docs.kucoin.center/futures/#get-current-mark-price](https://docs.kucoin.center/futures/#get-current-mark-price)  
 </summary>
 <p>
 
@@ -118,8 +115,6 @@ Task<WebCallResult<KucoinMarkPrice>> GetCurrentMarkPriceAsync(string symbol, [Op
 
 *Get the current mark price*  
 
-[https://docs.kucoin.center/futures/#get-current-mark-price](https://docs.kucoin.center/futures/#get-current-mark-price)  
-
 </p>
 </details>
 
@@ -127,7 +122,8 @@ Task<WebCallResult<KucoinMarkPrice>> GetCurrentMarkPriceAsync(string symbol, [Op
 
 <details>
 <summary>
-<b>GetIndexListAsync</b>
+<b>GetIndexListAsync</b>  
+[https://docs.kucoin.center/futures/#get-index-list](https://docs.kucoin.center/futures/#get-index-list)  
 </summary>
 <p>
 
@@ -147,8 +143,6 @@ Task<WebCallResult<KucoinPaginatedSlider<KucoinIndex>>> GetIndexListAsync(string
 
 *Get index list*  
 
-[https://docs.kucoin.center/futures/#get-index-list](https://docs.kucoin.center/futures/#get-index-list)  
-
 </p>
 </details>
 
@@ -156,7 +150,8 @@ Task<WebCallResult<KucoinPaginatedSlider<KucoinIndex>>> GetIndexListAsync(string
 
 <details>
 <summary>
-<b>GetInterestRatesAsync</b>
+<b>GetInterestRatesAsync</b>  
+[https://docs.kucoin.center/futures/#get-interest-rate-list](https://docs.kucoin.center/futures/#get-interest-rate-list)  
 </summary>
 <p>
 
@@ -176,8 +171,6 @@ Task<WebCallResult<KucoinPaginatedSlider<KucoinFuturesInterest>>> GetInterestRat
 
 *Get interest rate list*  
 
-[https://docs.kucoin.center/futures/#get-interest-rate-list](https://docs.kucoin.center/futures/#get-interest-rate-list)  
-
 </p>
 </details>
 
@@ -185,7 +178,8 @@ Task<WebCallResult<KucoinPaginatedSlider<KucoinFuturesInterest>>> GetInterestRat
 
 <details>
 <summary>
-<b>GetKlinesAsync</b>
+<b>GetKlinesAsync</b>  
+[https://docs.kucoin.center/futures/#get-k-line-data-of-contract](https://docs.kucoin.center/futures/#get-k-line-data-of-contract)  
 </summary>
 <p>
 
@@ -203,8 +197,6 @@ Task<WebCallResult<IEnumerable<KucoinFuturesKline>>> GetKlinesAsync(string symbo
 
 *Get kline data*  
 
-[https://docs.kucoin.center/futures/#get-k-line-data-of-contract](https://docs.kucoin.center/futures/#get-k-line-data-of-contract)  
-
 </p>
 </details>
 
@@ -212,7 +204,8 @@ Task<WebCallResult<IEnumerable<KucoinFuturesKline>>> GetKlinesAsync(string symbo
 
 <details>
 <summary>
-<b>GetOpenContractsAsync</b>
+<b>GetOpenContractsAsync</b>  
+[https://docs.kucoin.center/futures/#get-open-contract-list](https://docs.kucoin.center/futures/#get-open-contract-list)  
 </summary>
 <p>
 
@@ -226,8 +219,6 @@ Task<WebCallResult<IEnumerable<KucoinContract>>> GetOpenContractsAsync([Optional
 
 *Get open contract list*  
 
-[https://docs.kucoin.center/futures/#get-open-contract-list](https://docs.kucoin.center/futures/#get-open-contract-list)  
-
 </p>
 </details>
 
@@ -235,7 +226,8 @@ Task<WebCallResult<IEnumerable<KucoinContract>>> GetOpenContractsAsync([Optional
 
 <details>
 <summary>
-<b>GetPremiumIndexAsync</b>
+<b>GetPremiumIndexAsync</b>  
+[https://docs.kucoin.center/futures/#get-premium-index](https://docs.kucoin.center/futures/#get-premium-index)  
 </summary>
 <p>
 
@@ -255,8 +247,6 @@ Task<WebCallResult<KucoinPaginatedSlider<KucoinPremiumIndex>>> GetPremiumIndexAs
 
 *Get premium index*  
 
-[https://docs.kucoin.center/futures/#get-premium-index](https://docs.kucoin.center/futures/#get-premium-index)  
-
 </p>
 </details>
 
@@ -264,7 +254,8 @@ Task<WebCallResult<KucoinPaginatedSlider<KucoinPremiumIndex>>> GetPremiumIndexAs
 
 <details>
 <summary>
-<b>GetServerTimeAsync</b>
+<b>GetServerTimeAsync</b>  
+[https://docs.kucoin.center/futures/#server-time](https://docs.kucoin.center/futures/#server-time)  
 </summary>
 <p>
 
@@ -278,8 +269,6 @@ Task<WebCallResult<DateTime>> GetServerTimeAsync([Optional] CancellationToken ct
 
 *Get the server time*  
 
-[https://docs.kucoin.center/futures/#server-time](https://docs.kucoin.center/futures/#server-time)  
-
 </p>
 </details>
 
@@ -287,7 +276,8 @@ Task<WebCallResult<DateTime>> GetServerTimeAsync([Optional] CancellationToken ct
 
 <details>
 <summary>
-<b>GetServiceStatusAsync</b>
+<b>GetServiceStatusAsync</b>  
+[https://docs.kucoin.center/futures/#get-the-service-status](https://docs.kucoin.center/futures/#get-the-service-status)  
 </summary>
 <p>
 
@@ -301,8 +291,6 @@ Task<WebCallResult<KucoinFuturesServiceStatus>> GetServiceStatusAsync([Optional]
 
 *Get the service status*  
 
-[https://docs.kucoin.center/futures/#get-the-service-status](https://docs.kucoin.center/futures/#get-the-service-status)  
-
 </p>
 </details>
 
@@ -310,7 +298,8 @@ Task<WebCallResult<KucoinFuturesServiceStatus>> GetServiceStatusAsync([Optional]
 
 <details>
 <summary>
-<b>GetTickerAsync</b>
+<b>GetTickerAsync</b>  
+[https://docs.kucoin.center/futures/#get-real-time-ticker](https://docs.kucoin.center/futures/#get-real-time-ticker)  
 </summary>
 <p>
 
@@ -325,8 +314,6 @@ Task<WebCallResult<KucoinFuturesTick>> GetTickerAsync(string symbol, [Optional] 
 
 *Get the ticker for a contract*  
 
-[https://docs.kucoin.center/futures/#get-real-time-ticker](https://docs.kucoin.center/futures/#get-real-time-ticker)  
-
 </p>
 </details>
 
@@ -334,7 +321,8 @@ Task<WebCallResult<KucoinFuturesTick>> GetTickerAsync(string symbol, [Optional] 
 
 <details>
 <summary>
-<b>GetTradeHistoryAsync</b>
+<b>GetTradeHistoryAsync</b>  
+[https://docs.kucoin.center/futures/#transaction-history](https://docs.kucoin.center/futures/#transaction-history)  
 </summary>
 <p>
 
@@ -348,8 +336,6 @@ Task<WebCallResult<IEnumerable<KucoinFuturesTrade>>> GetTradeHistoryAsync(string
 |`ct`|Cancellation token|
 
 *Get the most recent trades*  
-
-[https://docs.kucoin.center/futures/#transaction-history](https://docs.kucoin.center/futures/#transaction-history)  
 
 </p>
 </details>

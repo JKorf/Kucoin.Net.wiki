@@ -6,7 +6,8 @@
 
 <details>
 <summary>
-<b>SubscribeToAggregatedOrderBookUpdatesAsync</b>
+<b>SubscribeToAggregatedOrderBookUpdatesAsync</b>  
+[https://docs.kucoin.com/#level-2-market-data](https://docs.kucoin.com/#level-2-market-data)  
 </summary>
 <p>
 
@@ -22,8 +23,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToAggregatedOrderBookUpdatesAsync(
 
 *Subscribe to aggregated order book updates*  
 
-[https://docs.kucoin.com/#level-2-market-data](https://docs.kucoin.com/#level-2-market-data)  
-
 </p>
 </details>
 
@@ -31,7 +30,8 @@ Task<CallResult<UpdateSubscription>> SubscribeToAggregatedOrderBookUpdatesAsync(
 
 <details>
 <summary>
-<b>SubscribeToAggregatedOrderBookUpdatesAsync</b>
+<b>SubscribeToAggregatedOrderBookUpdatesAsync</b>  
+[https://docs.kucoin.com/#level-2-market-data](https://docs.kucoin.com/#level-2-market-data)  
 </summary>
 <p>
 
@@ -47,8 +47,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToAggregatedOrderBookUpdatesAsync(
 
 *Subscribe to aggregated order book updates*  
 
-[https://docs.kucoin.com/#level-2-market-data](https://docs.kucoin.com/#level-2-market-data)  
-
 </p>
 </details>
 
@@ -56,7 +54,8 @@ Task<CallResult<UpdateSubscription>> SubscribeToAggregatedOrderBookUpdatesAsync(
 
 <details>
 <summary>
-<b>SubscribeToAllTickerUpdatesAsync</b>
+<b>SubscribeToAllTickerUpdatesAsync</b>  
+[https://docs.kucoin.com/#all-symbols-ticker](https://docs.kucoin.com/#all-symbols-ticker)  
 </summary>
 <p>
 
@@ -71,8 +70,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToAllTickerUpdatesAsync(Action<Dat
 
 *Subscribe to updates for all symbol tickers*  
 
-[https://docs.kucoin.com/#all-symbols-ticker](https://docs.kucoin.com/#all-symbols-ticker)  
-
 </p>
 </details>
 
@@ -80,7 +77,8 @@ Task<CallResult<UpdateSubscription>> SubscribeToAllTickerUpdatesAsync(Action<Dat
 
 <details>
 <summary>
-<b>SubscribeToBalanceUpdatesAsync</b>
+<b>SubscribeToBalanceUpdatesAsync</b>  
+[https://docs.kucoin.com/#account-balance-notice](https://docs.kucoin.com/#account-balance-notice)  
 </summary>
 <p>
 
@@ -95,8 +93,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToBalanceUpdatesAsync(Action<DataE
 
 *Subscribe to balance updates*  
 
-[https://docs.kucoin.com/#account-balance-notice](https://docs.kucoin.com/#account-balance-notice)  
-
 </p>
 </details>
 
@@ -104,7 +100,8 @@ Task<CallResult<UpdateSubscription>> SubscribeToBalanceUpdatesAsync(Action<DataE
 
 <details>
 <summary>
-<b>SubscribeToFundingBookUpdatesAsync</b>
+<b>SubscribeToFundingBookUpdatesAsync</b>  
+[https://docs.kucoin.com/#order-book-change](https://docs.kucoin.com/#order-book-change)  
 </summary>
 <p>
 
@@ -120,8 +117,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToFundingBookUpdatesAsync(string c
 
 *Subscribe to funding book updates*  
 
-[https://docs.kucoin.com/#order-book-change](https://docs.kucoin.com/#order-book-change)  
-
 </p>
 </details>
 
@@ -129,7 +124,8 @@ Task<CallResult<UpdateSubscription>> SubscribeToFundingBookUpdatesAsync(string c
 
 <details>
 <summary>
-<b>SubscribeToFundingBookUpdatesAsync</b>
+<b>SubscribeToFundingBookUpdatesAsync</b>  
+[https://docs.kucoin.com/#order-book-change](https://docs.kucoin.com/#order-book-change)  
 </summary>
 <p>
 
@@ -145,8 +141,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToFundingBookUpdatesAsync(IEnumera
 
 *Subscribe to funding book updates*  
 
-[https://docs.kucoin.com/#order-book-change](https://docs.kucoin.com/#order-book-change)  
-
 </p>
 </details>
 
@@ -154,7 +148,8 @@ Task<CallResult<UpdateSubscription>> SubscribeToFundingBookUpdatesAsync(IEnumera
 
 <details>
 <summary>
-<b>SubscribeToIndexPriceUpdatesAsync</b>
+<b>SubscribeToIndexPriceUpdatesAsync</b>  
+[https://docs.kucoin.com/#index-price](https://docs.kucoin.com/#index-price)  
 </summary>
 <p>
 
@@ -170,8 +165,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToIndexPriceUpdatesAsync(string sy
 
 *Subscribe to index price updates*  
 
-[https://docs.kucoin.com/#index-price](https://docs.kucoin.com/#index-price)  
-
 </p>
 </details>
 
@@ -179,7 +172,8 @@ Task<CallResult<UpdateSubscription>> SubscribeToIndexPriceUpdatesAsync(string sy
 
 <details>
 <summary>
-<b>SubscribeToIndexPriceUpdatesAsync</b>
+<b>SubscribeToIndexPriceUpdatesAsync</b>  
+[https://docs.kucoin.com/#index-price](https://docs.kucoin.com/#index-price)  
 </summary>
 <p>
 
@@ -195,8 +189,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToIndexPriceUpdatesAsync(IEnumerab
 
 *Subscribe to index price updates*  
 
-[https://docs.kucoin.com/#index-price](https://docs.kucoin.com/#index-price)  
-
 </p>
 </details>
 
@@ -204,7 +196,8 @@ Task<CallResult<UpdateSubscription>> SubscribeToIndexPriceUpdatesAsync(IEnumerab
 
 <details>
 <summary>
-<b>SubscribeToKlineUpdatesAsync</b>
+<b>SubscribeToKlineUpdatesAsync</b>  
+[https://docs.kucoin.com/#klines](https://docs.kucoin.com/#klines)  
 </summary>
 <p>
 
@@ -221,8 +214,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToKlineUpdatesAsync(string symbol,
 
 *Subscribe to kline updates*  
 
-[https://docs.kucoin.com/#klines](https://docs.kucoin.com/#klines)  
-
 </p>
 </details>
 
@@ -230,7 +221,8 @@ Task<CallResult<UpdateSubscription>> SubscribeToKlineUpdatesAsync(string symbol,
 
 <details>
 <summary>
-<b>SubscribeToMarkPriceUpdatesAsync</b>
+<b>SubscribeToMarkPriceUpdatesAsync</b>  
+[https://docs.kucoin.com/#mark-price](https://docs.kucoin.com/#mark-price)  
 </summary>
 <p>
 
@@ -246,8 +238,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToMarkPriceUpdatesAsync(string sym
 
 *Subscribe to mark price updates*  
 
-[https://docs.kucoin.com/#mark-price](https://docs.kucoin.com/#mark-price)  
-
 </p>
 </details>
 
@@ -255,7 +245,8 @@ Task<CallResult<UpdateSubscription>> SubscribeToMarkPriceUpdatesAsync(string sym
 
 <details>
 <summary>
-<b>SubscribeToMarkPriceUpdatesAsync</b>
+<b>SubscribeToMarkPriceUpdatesAsync</b>  
+[https://docs.kucoin.com/#mark-price](https://docs.kucoin.com/#mark-price)  
 </summary>
 <p>
 
@@ -271,8 +262,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToMarkPriceUpdatesAsync(IEnumerabl
 
 *Subscribe to mark price updates*  
 
-[https://docs.kucoin.com/#mark-price](https://docs.kucoin.com/#mark-price)  
-
 </p>
 </details>
 
@@ -280,7 +269,7 @@ Task<CallResult<UpdateSubscription>> SubscribeToMarkPriceUpdatesAsync(IEnumerabl
 
 <details>
 <summary>
-<b>SubscribeToMatchEngineUpdatesAsync</b>
+<b>SubscribeToMatchEngineUpdatesAsync</b>  
 </summary>
 <p>
 
@@ -308,7 +297,7 @@ Task<CallResult<UpdateSubscription>> SubscribeToMatchEngineUpdatesAsync(string s
 
 <details>
 <summary>
-<b>SubscribeToMatchEngineUpdatesAsync</b>
+<b>SubscribeToMatchEngineUpdatesAsync</b>  
 </summary>
 <p>
 
@@ -336,7 +325,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToMatchEngineUpdatesAsync(IEnumera
 
 <details>
 <summary>
-<b>SubscribeToOrderBookUpdatesAsync</b>
+<b>SubscribeToOrderBookUpdatesAsync</b>  
+[https://docs.kucoin.com/#level2-5-best-ask-bid-orders](https://docs.kucoin.com/#level2-5-best-ask-bid-orders)  
+[https://docs.kucoin.com/#level2-50-best-ask-bid-orders](https://docs.kucoin.com/#level2-50-best-ask-bid-orders)  
 </summary>
 <p>
 
@@ -353,9 +344,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToOrderBookUpdatesAsync(string sym
 
 *Subscribe to full order book updates*  
 
-[https://docs.kucoin.com/#level2-5-best-ask-bid-orders](https://docs.kucoin.com/#level2-5-best-ask-bid-orders)  
-[https://docs.kucoin.com/#level2-50-best-ask-bid-orders](https://docs.kucoin.com/#level2-50-best-ask-bid-orders)  
-
 </p>
 </details>
 
@@ -363,7 +351,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToOrderBookUpdatesAsync(string sym
 
 <details>
 <summary>
-<b>SubscribeToOrderBookUpdatesAsync</b>
+<b>SubscribeToOrderBookUpdatesAsync</b>  
+[https://docs.kucoin.com/#level2-5-best-ask-bid-orders](https://docs.kucoin.com/#level2-5-best-ask-bid-orders)  
+[https://docs.kucoin.com/#level2-50-best-ask-bid-orders](https://docs.kucoin.com/#level2-50-best-ask-bid-orders)  
 </summary>
 <p>
 
@@ -380,9 +370,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToOrderBookUpdatesAsync(IEnumerabl
 
 *Subscribe to full order book updates*  
 
-[https://docs.kucoin.com/#level2-5-best-ask-bid-orders](https://docs.kucoin.com/#level2-5-best-ask-bid-orders)  
-[https://docs.kucoin.com/#level2-50-best-ask-bid-orders](https://docs.kucoin.com/#level2-50-best-ask-bid-orders)  
-
 </p>
 </details>
 
@@ -390,7 +377,8 @@ Task<CallResult<UpdateSubscription>> SubscribeToOrderBookUpdatesAsync(IEnumerabl
 
 <details>
 <summary>
-<b>SubscribeToOrderUpdatesAsync</b>
+<b>SubscribeToOrderUpdatesAsync</b>  
+[https://docs.kucoin.com/#private-order-change-events](https://docs.kucoin.com/#private-order-change-events)  
 </summary>
 <p>
 
@@ -406,8 +394,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToOrderUpdatesAsync(Action<DataEve
 
 *Subscribe to order updates for your own orders*  
 
-[https://docs.kucoin.com/#private-order-change-events](https://docs.kucoin.com/#private-order-change-events)  
-
 </p>
 </details>
 
@@ -415,7 +401,8 @@ Task<CallResult<UpdateSubscription>> SubscribeToOrderUpdatesAsync(Action<DataEve
 
 <details>
 <summary>
-<b>SubscribeToSnapshotUpdatesAsync</b>
+<b>SubscribeToSnapshotUpdatesAsync</b>  
+[https://docs.kucoin.com/#symbol-snapshot](https://docs.kucoin.com/#symbol-snapshot)  
 </summary>
 <p>
 
@@ -431,8 +418,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToSnapshotUpdatesAsync(string symb
 
 *Subscribe to updates for symbol or market snapshots*  
 
-[https://docs.kucoin.com/#symbol-snapshot](https://docs.kucoin.com/#symbol-snapshot)  
-
 </p>
 </details>
 
@@ -440,7 +425,8 @@ Task<CallResult<UpdateSubscription>> SubscribeToSnapshotUpdatesAsync(string symb
 
 <details>
 <summary>
-<b>SubscribeToSnapshotUpdatesAsync</b>
+<b>SubscribeToSnapshotUpdatesAsync</b>  
+[https://docs.kucoin.com/#symbol-snapshot](https://docs.kucoin.com/#symbol-snapshot)  
 </summary>
 <p>
 
@@ -456,8 +442,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToSnapshotUpdatesAsync(IEnumerable
 
 *Subscribe to updates for symbol or market snapshots*  
 
-[https://docs.kucoin.com/#symbol-snapshot](https://docs.kucoin.com/#symbol-snapshot)  
-
 </p>
 </details>
 
@@ -465,7 +449,8 @@ Task<CallResult<UpdateSubscription>> SubscribeToSnapshotUpdatesAsync(IEnumerable
 
 <details>
 <summary>
-<b>SubscribeToStopOrderUpdatesAsync</b>
+<b>SubscribeToStopOrderUpdatesAsync</b>  
+[https://docs.kucoin.com/#margin-order-done-event](https://docs.kucoin.com/#margin-order-done-event)  
 </summary>
 <p>
 
@@ -480,8 +465,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToStopOrderUpdatesAsync(Action<Dat
 
 *Subscribe to updates for stop orders*  
 
-[https://docs.kucoin.com/#margin-order-done-event](https://docs.kucoin.com/#margin-order-done-event)  
-
 </p>
 </details>
 
@@ -489,7 +472,8 @@ Task<CallResult<UpdateSubscription>> SubscribeToStopOrderUpdatesAsync(Action<Dat
 
 <details>
 <summary>
-<b>SubscribeToTickerUpdatesAsync</b>
+<b>SubscribeToTickerUpdatesAsync</b>  
+[https://docs.kucoin.com/#symbol-ticker](https://docs.kucoin.com/#symbol-ticker)  
 </summary>
 <p>
 
@@ -505,8 +489,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToTickerUpdatesAsync(string symbol
 
 *Subscribe to updates for a symbol ticker*  
 
-[https://docs.kucoin.com/#symbol-ticker](https://docs.kucoin.com/#symbol-ticker)  
-
 </p>
 </details>
 
@@ -514,7 +496,8 @@ Task<CallResult<UpdateSubscription>> SubscribeToTickerUpdatesAsync(string symbol
 
 <details>
 <summary>
-<b>SubscribeToTickerUpdatesAsync</b>
+<b>SubscribeToTickerUpdatesAsync</b>  
+[https://docs.kucoin.com/#symbol-ticker](https://docs.kucoin.com/#symbol-ticker)  
 </summary>
 <p>
 
@@ -530,8 +513,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToTickerUpdatesAsync(IEnumerable<s
 
 *Subscribe to updates for a symbol ticker*  
 
-[https://docs.kucoin.com/#symbol-ticker](https://docs.kucoin.com/#symbol-ticker)  
-
 </p>
 </details>
 
@@ -539,7 +520,8 @@ Task<CallResult<UpdateSubscription>> SubscribeToTickerUpdatesAsync(IEnumerable<s
 
 <details>
 <summary>
-<b>SubscribeToTradeUpdatesAsync</b>
+<b>SubscribeToTradeUpdatesAsync</b>  
+[https://docs.kucoin.com/#match-execution-data](https://docs.kucoin.com/#match-execution-data)  
 </summary>
 <p>
 
@@ -554,8 +536,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToTradeUpdatesAsync(string symbol,
 |`ct`|Cancellation token for closing this subscription|
 
 *Subscribe to trade updates*  
-
-[https://docs.kucoin.com/#match-execution-data](https://docs.kucoin.com/#match-execution-data)  
 
 </p>
 </details>

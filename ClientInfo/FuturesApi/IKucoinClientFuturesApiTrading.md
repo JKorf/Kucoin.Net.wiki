@@ -6,7 +6,8 @@
 
 <details>
 <summary>
-<b>CancelAllOrdersAsync</b>
+<b>CancelAllOrdersAsync</b>  
+[https://docs.kucoin.center/futures/#limit-order-mass-cancelation](https://docs.kucoin.center/futures/#limit-order-mass-cancelation)  
 </summary>
 <p>
 
@@ -21,8 +22,6 @@ Task<WebCallResult<KucoinCanceledOrders>> CancelAllOrdersAsync([Optional] string
 
 *Cancel all open orders*  
 
-[https://docs.kucoin.center/futures/#limit-order-mass-cancelation](https://docs.kucoin.center/futures/#limit-order-mass-cancelation)  
-
 </p>
 </details>
 
@@ -30,7 +29,8 @@ Task<WebCallResult<KucoinCanceledOrders>> CancelAllOrdersAsync([Optional] string
 
 <details>
 <summary>
-<b>CancelAllStopOrdersAsync</b>
+<b>CancelAllStopOrdersAsync</b>  
+[https://docs.kucoin.center/futures/#stop-order-mass-cancelation](https://docs.kucoin.center/futures/#stop-order-mass-cancelation)  
 </summary>
 <p>
 
@@ -45,8 +45,6 @@ Task<WebCallResult<KucoinCanceledOrders>> CancelAllStopOrdersAsync([Optional] st
 
 *Cancel all open stop orders*  
 
-[https://docs.kucoin.center/futures/#stop-order-mass-cancelation](https://docs.kucoin.center/futures/#stop-order-mass-cancelation)  
-
 </p>
 </details>
 
@@ -54,7 +52,8 @@ Task<WebCallResult<KucoinCanceledOrders>> CancelAllStopOrdersAsync([Optional] st
 
 <details>
 <summary>
-<b>CancelOrderAsync</b>
+<b>CancelOrderAsync</b>  
+[https://docs.kucoin.center/futures/#cancel-an-order](https://docs.kucoin.center/futures/#cancel-an-order)  
 </summary>
 <p>
 
@@ -69,8 +68,6 @@ Task<WebCallResult<KucoinCanceledOrders>> CancelOrderAsync(string orderId, [Opti
 
 *Cancel an order*  
 
-[https://docs.kucoin.center/futures/#cancel-an-order](https://docs.kucoin.center/futures/#cancel-an-order)  
-
 </p>
 </details>
 
@@ -78,7 +75,8 @@ Task<WebCallResult<KucoinCanceledOrders>> CancelOrderAsync(string orderId, [Opti
 
 <details>
 <summary>
-<b>GetClosedOrdersAsync</b>
+<b>GetClosedOrdersAsync</b>  
+[https://docs.kucoin.center/futures/#get-list-of-orders-completed-in-24h](https://docs.kucoin.center/futures/#get-list-of-orders-completed-in-24h)  
 </summary>
 <p>
 
@@ -92,8 +90,6 @@ Task<WebCallResult<IEnumerable<KucoinFuturesOrder>>> GetClosedOrdersAsync([Optio
 
 *Get list of 1000 most recent orders in the last 24 hours*  
 
-[https://docs.kucoin.center/futures/#get-list-of-orders-completed-in-24h](https://docs.kucoin.center/futures/#get-list-of-orders-completed-in-24h)  
-
 </p>
 </details>
 
@@ -101,7 +97,8 @@ Task<WebCallResult<IEnumerable<KucoinFuturesOrder>>> GetClosedOrdersAsync([Optio
 
 <details>
 <summary>
-<b>GetOrderAsync</b>
+<b>GetOrderAsync</b>  
+[https://docs.kucoin.center/futures/#get-details-of-a-single-order](https://docs.kucoin.center/futures/#get-details-of-a-single-order)  
 </summary>
 <p>
 
@@ -116,8 +113,6 @@ Task<WebCallResult<KucoinFuturesOrder>> GetOrderAsync(string orderId, [Optional]
 
 *Get details on an order*  
 
-[https://docs.kucoin.center/futures/#get-details-of-a-single-order](https://docs.kucoin.center/futures/#get-details-of-a-single-order)  
-
 </p>
 </details>
 
@@ -125,7 +120,8 @@ Task<WebCallResult<KucoinFuturesOrder>> GetOrderAsync(string orderId, [Optional]
 
 <details>
 <summary>
-<b>GetOrderByClientOrderIdAsync</b>
+<b>GetOrderByClientOrderIdAsync</b>  
+[https://docs.kucoin.center/futures/#get-details-of-a-single-order](https://docs.kucoin.center/futures/#get-details-of-a-single-order)  
 </summary>
 <p>
 
@@ -140,8 +136,6 @@ Task<WebCallResult<KucoinFuturesOrder>> GetOrderByClientOrderIdAsync(string clie
 
 *Get details on an order*  
 
-[https://docs.kucoin.center/futures/#get-details-of-a-single-order](https://docs.kucoin.center/futures/#get-details-of-a-single-order)  
-
 </p>
 </details>
 
@@ -149,7 +143,8 @@ Task<WebCallResult<KucoinFuturesOrder>> GetOrderByClientOrderIdAsync(string clie
 
 <details>
 <summary>
-<b>GetOrdersAsync</b>
+<b>GetOrdersAsync</b>  
+[https://docs.kucoin.center/futures/#get-order-list](https://docs.kucoin.center/futures/#get-order-list)  
 </summary>
 <p>
 
@@ -171,8 +166,6 @@ Task<WebCallResult<KucoinPaginated<KucoinFuturesOrder>>> GetOrdersAsync([Optiona
 
 *Get list of orders*  
 
-[https://docs.kucoin.center/futures/#get-order-list](https://docs.kucoin.center/futures/#get-order-list)  
-
 </p>
 </details>
 
@@ -180,7 +173,8 @@ Task<WebCallResult<KucoinPaginated<KucoinFuturesOrder>>> GetOrdersAsync([Optiona
 
 <details>
 <summary>
-<b>GetRecentUserTradesAsync</b>
+<b>GetRecentUserTradesAsync</b>  
+[https://docs.kucoin.center/futures/#recent-fills](https://docs.kucoin.center/futures/#recent-fills)  
 </summary>
 <p>
 
@@ -194,8 +188,6 @@ Task<WebCallResult<IEnumerable<KucoinFuturesUserTrade>>> GetRecentUserTradesAsyn
 
 *Get list of 1000 most recent user trades in the last 24 hours*  
 
-[https://docs.kucoin.center/futures/#recent-fills](https://docs.kucoin.center/futures/#recent-fills)  
-
 </p>
 </details>
 
@@ -203,7 +195,8 @@ Task<WebCallResult<IEnumerable<KucoinFuturesUserTrade>>> GetRecentUserTradesAsyn
 
 <details>
 <summary>
-<b>GetUntriggeredStopOrdersAsync</b>
+<b>GetUntriggeredStopOrdersAsync</b>  
+[https://docs.kucoin.center/futures/#get-untriggered-stop-order-list](https://docs.kucoin.center/futures/#get-untriggered-stop-order-list)  
 </summary>
 <p>
 
@@ -224,8 +217,6 @@ Task<WebCallResult<KucoinPaginated<KucoinFuturesOrder>>> GetUntriggeredStopOrder
 
 *Get list of untriggered stop orders*  
 
-[https://docs.kucoin.center/futures/#get-untriggered-stop-order-list](https://docs.kucoin.center/futures/#get-untriggered-stop-order-list)  
-
 </p>
 </details>
 
@@ -233,7 +224,8 @@ Task<WebCallResult<KucoinPaginated<KucoinFuturesOrder>>> GetUntriggeredStopOrder
 
 <details>
 <summary>
-<b>GetUserTradesAsync</b>
+<b>GetUserTradesAsync</b>  
+[https://docs.kucoin.center/futures/#get-fills](https://docs.kucoin.center/futures/#get-fills)  
 </summary>
 <p>
 
@@ -255,8 +247,6 @@ Task<WebCallResult<KucoinPaginated<KucoinFuturesUserTrade>>> GetUserTradesAsync(
 
 *Get list of user trades*  
 
-[https://docs.kucoin.center/futures/#get-fills](https://docs.kucoin.center/futures/#get-fills)  
-
 </p>
 </details>
 
@@ -264,7 +254,8 @@ Task<WebCallResult<KucoinPaginated<KucoinFuturesUserTrade>>> GetUserTradesAsync(
 
 <details>
 <summary>
-<b>PlaceOrderAsync</b>
+<b>PlaceOrderAsync</b>  
+[https://docs.kucoin.center/futures/#place-an-order](https://docs.kucoin.center/futures/#place-an-order)  
 </summary>
 <p>
 
@@ -296,8 +287,6 @@ Task<WebCallResult<KucoinNewOrder>> PlaceOrderAsync(string symbol, OrderSide sid
 |`ct`|Cancellation token|
 
 *Place a new order*  
-
-[https://docs.kucoin.center/futures/#place-an-order](https://docs.kucoin.center/futures/#place-an-order)  
 
 </p>
 </details>
