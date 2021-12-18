@@ -7,6 +7,7 @@
 <details>
 <summary>
 <b>CancelWithdrawalAsync</b>  
+
 [https://docs.kucoin.com/#cancel-withdrawal](https://docs.kucoin.com/#cancel-withdrawal)  
 </summary>
 <p>
@@ -30,6 +31,7 @@ Task<WebCallResult<object>> CancelWithdrawalAsync(string withdrawalId, [Optional
 <details>
 <summary>
 <b>CreateAccountAsync</b>  
+
 [https://docs.kucoin.com/#create-an-account](https://docs.kucoin.com/#create-an-account)  
 </summary>
 <p>
@@ -54,6 +56,7 @@ Task<WebCallResult<KucoinNewAccount>> CreateAccountAsync(AccountType type, strin
 <details>
 <summary>
 <b>CreateDepositAddressAsync</b>  
+
 [https://docs.kucoin.com/#create-deposit-address](https://docs.kucoin.com/#create-deposit-address)  
 </summary>
 <p>
@@ -78,6 +81,7 @@ Task<WebCallResult<KucoinDepositAddress>> CreateDepositAddressAsync(string asset
 <details>
 <summary>
 <b>GetAccountAsync</b>  
+
 [https://docs.kucoin.com/#get-an-account](https://docs.kucoin.com/#get-an-account)  
 </summary>
 <p>
@@ -101,6 +105,7 @@ Task<WebCallResult<KucoinAccountSingle>> GetAccountAsync(string accountId, [Opti
 <details>
 <summary>
 <b>GetAccountLedgerAsync</b>  
+
 [https://docs.kucoin.com/#get-account-ledgers-deprecated](https://docs.kucoin.com/#get-account-ledgers-deprecated)  
 </summary>
 <p>
@@ -128,6 +133,7 @@ Task<WebCallResult<KucoinPaginated<KucoinAccountActivity>>> GetAccountLedgerAsyn
 <details>
 <summary>
 <b>GetAccountLedgersAsync</b>  
+
 [https://docs.kucoin.com/#get-account-ledgers](https://docs.kucoin.com/#get-account-ledgers)  
 </summary>
 <p>
@@ -157,6 +163,7 @@ Task<WebCallResult<KucoinPaginated<KucoinAccountActivity>>> GetAccountLedgersAsy
 <details>
 <summary>
 <b>GetAccountsAsync</b>  
+
 [https://docs.kucoin.com/#list-accounts](https://docs.kucoin.com/#list-accounts)  
 </summary>
 <p>
@@ -181,6 +188,7 @@ Task<WebCallResult<IEnumerable<KucoinAccount>>> GetAccountsAsync([Optional] stri
 <details>
 <summary>
 <b>GetBasicUserFeeAsync</b>  
+
 [https://docs.kucoin.com/#basic-user-fee](https://docs.kucoin.com/#basic-user-fee)  
 </summary>
 <p>
@@ -203,6 +211,7 @@ Task<WebCallResult<KucoinUserFee>> GetBasicUserFeeAsync([Optional] CancellationT
 <details>
 <summary>
 <b>GetDepositAddressAsync</b>  
+
 [https://docs.kucoin.com/#get-deposit-address](https://docs.kucoin.com/#get-deposit-address)  
 </summary>
 <p>
@@ -227,6 +236,7 @@ Task<WebCallResult<KucoinDepositAddress>> GetDepositAddressAsync(string asset, [
 <details>
 <summary>
 <b>GetDepositAddressesAsync</b>  
+
 [https://docs.kucoin.com/#get-deposit-addresses-v2](https://docs.kucoin.com/#get-deposit-addresses-v2)  
 </summary>
 <p>
@@ -250,6 +260,7 @@ Task<WebCallResult<IEnumerable<KucoinDepositAddress>>> GetDepositAddressesAsync(
 <details>
 <summary>
 <b>GetDepositsAsync</b>  
+
 [https://docs.kucoin.com/#get-deposit-list](https://docs.kucoin.com/#get-deposit-list)  
 </summary>
 <p>
@@ -278,6 +289,7 @@ Task<WebCallResult<KucoinPaginated<KucoinDeposit>>> GetDepositsAsync([Optional] 
 <details>
 <summary>
 <b>GetHistoricalDepositsAsync</b>  
+
 [https://docs.kucoin.com/#get-v1-historical-deposits-list](https://docs.kucoin.com/#get-v1-historical-deposits-list)  
 </summary>
 <p>
@@ -306,6 +318,7 @@ Task<WebCallResult<KucoinPaginated<KucoinHistoricalDeposit>>> GetHistoricalDepos
 <details>
 <summary>
 <b>GetHistoricalWithdrawalsAsync</b>  
+
 [https://docs.kucoin.com/#get-v1-historical-withdrawals-list](https://docs.kucoin.com/#get-v1-historical-withdrawals-list)  
 </summary>
 <p>
@@ -334,6 +347,7 @@ Task<WebCallResult<KucoinPaginated<KucoinHistoricalWithdrawal>>> GetHistoricalWi
 <details>
 <summary>
 <b>GetSymbolTradingFeesAsync</b>  
+
 [https://docs.kucoin.com/#actual-fee-rate-of-the-trading-pair](https://docs.kucoin.com/#actual-fee-rate-of-the-trading-pair)  
 </summary>
 <p>
@@ -357,6 +371,7 @@ Task<WebCallResult<IEnumerable<KucoinTradeFee>>> GetSymbolTradingFeesAsync(strin
 <details>
 <summary>
 <b>GetSymbolTradingFeesAsync</b>  
+
 [https://docs.kucoin.com/#actual-fee-rate-of-the-trading-pair](https://docs.kucoin.com/#actual-fee-rate-of-the-trading-pair)  
 </summary>
 <p>
@@ -380,6 +395,7 @@ Task<WebCallResult<IEnumerable<KucoinTradeFee>>> GetSymbolTradingFeesAsync(IEnum
 <details>
 <summary>
 <b>GetTransferableAsync</b>  
+
 [https://docs.kucoin.com/#get-the-transferable](https://docs.kucoin.com/#get-the-transferable)  
 </summary>
 <p>
@@ -404,6 +420,7 @@ Task<WebCallResult<KucoinTransferableAccount>> GetTransferableAsync(string asset
 <details>
 <summary>
 <b>GetUserInfoAsync</b>  
+
 [https://docs.kucoin.com/#get-user-info-of-all-sub-accounts](https://docs.kucoin.com/#get-user-info-of-all-sub-accounts)  
 </summary>
 <p>
@@ -426,6 +443,7 @@ Task<WebCallResult<IEnumerable<KucoinSubUser>>> GetUserInfoAsync([Optional] Canc
 <details>
 <summary>
 <b>GetWithdrawalQuotasAsync</b>  
+
 [https://docs.kucoin.com/#get-withdrawal-quotas](https://docs.kucoin.com/#get-withdrawal-quotas)  
 </summary>
 <p>
@@ -450,6 +468,7 @@ Task<WebCallResult<KucoinWithdrawalQuota>> GetWithdrawalQuotasAsync(string asset
 <details>
 <summary>
 <b>GetWithdrawalsAsync</b>  
+
 [https://docs.kucoin.com/#get-withdrawals-list](https://docs.kucoin.com/#get-withdrawals-list)  
 </summary>
 <p>
@@ -478,6 +497,7 @@ Task<WebCallResult<KucoinPaginated<KucoinWithdrawal>>> GetWithdrawalsAsync([Opti
 <details>
 <summary>
 <b>InnerTransferAsync</b>  
+
 [https://docs.kucoin.com/#transfer-between-master-user-and-sub-user](https://docs.kucoin.com/#transfer-between-master-user-and-sub-user)  
 </summary>
 <p>
@@ -505,6 +525,7 @@ Task<WebCallResult<KucoinInnerTransfer>> InnerTransferAsync(string asset, Accoun
 <details>
 <summary>
 <b>WithdrawAsync</b>  
+
 [https://docs.kucoin.com/#apply-withdraw-2](https://docs.kucoin.com/#apply-withdraw-2)  
 </summary>
 <p>

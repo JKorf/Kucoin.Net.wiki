@@ -7,6 +7,7 @@
 <details>
 <summary>
 <b>AddMarginAsync</b>  
+
 [https://docs.kucoin.center/futures/#add-margin-manually](https://docs.kucoin.center/futures/#add-margin-manually)  
 </summary>
 <p>
@@ -32,6 +33,7 @@ Task<WebCallResult> AddMarginAsync(string symbol, decimal quantity, [Optional] s
 <details>
 <summary>
 <b>CancelTransferToMainAccountAsync</b>  
+
 [https://docs.kucoin.center/futures/#cancel-transfer-out-request](https://docs.kucoin.center/futures/#cancel-transfer-out-request)  
 </summary>
 <p>
@@ -55,6 +57,7 @@ Task<WebCallResult> CancelTransferToMainAccountAsync(string applyId, [Optional] 
 <details>
 <summary>
 <b>CancelWithdrawalAsync</b>  
+
 [https://docs.kucoin.center/futures/#cancel-withdrawal](https://docs.kucoin.center/futures/#cancel-withdrawal)  
 </summary>
 <p>
@@ -78,6 +81,7 @@ Task<WebCallResult> CancelWithdrawalAsync(string withdrawalId, [Optional] Cancel
 <details>
 <summary>
 <b>GetAccountOverviewAsync</b>  
+
 [https://docs.kucoin.center/futures/#get-account-overview](https://docs.kucoin.center/futures/#get-account-overview)  
 </summary>
 <p>
@@ -101,6 +105,7 @@ Task<WebCallResult<KucoinAccountOverview>> GetAccountOverviewAsync([Optional] st
 <details>
 <summary>
 <b>GetDepositAddressAsync</b>  
+
 [https://docs.kucoin.center/futures/#get-deposit-address](https://docs.kucoin.center/futures/#get-deposit-address)  
 </summary>
 <p>
@@ -124,6 +129,7 @@ Task<WebCallResult<KucoinDepositAddress>> GetDepositAddressAsync(string asset, [
 <details>
 <summary>
 <b>GetDepositHistoryAsync</b>  
+
 [https://docs.kucoin.center/futures/#get-deposits-list](https://docs.kucoin.center/futures/#get-deposits-list)  
 </summary>
 <p>
@@ -152,6 +158,7 @@ Task<WebCallResult<KucoinPaginated<KucoinDeposit>>> GetDepositHistoryAsync([Opti
 <details>
 <summary>
 <b>GetFundingHistoryAsync</b>  
+
 [https://docs.kucoin.center/futures/#get-funding-history](https://docs.kucoin.center/futures/#get-funding-history)  
 </summary>
 <p>
@@ -180,6 +187,7 @@ Task<WebCallResult<KucoinPaginatedSlider<KucoinFundingItem>>> GetFundingHistoryA
 <details>
 <summary>
 <b>GetOpenOrderValueAsync</b>  
+
 [https://docs.kucoin.center/futures/#active-order-value-calculation](https://docs.kucoin.center/futures/#active-order-value-calculation)  
 </summary>
 <p>
@@ -203,6 +211,7 @@ Task<WebCallResult<KucoinOrderValuation>> GetOpenOrderValueAsync(string symbol, 
 <details>
 <summary>
 <b>GetPositionAsync</b>  
+
 [https://docs.kucoin.center/futures/#get-position-details](https://docs.kucoin.center/futures/#get-position-details)  
 </summary>
 <p>
@@ -226,6 +235,7 @@ Task<WebCallResult<KucoinPosition>> GetPositionAsync(string symbol, [Optional] C
 <details>
 <summary>
 <b>GetPositionsAsync</b>  
+
 [https://docs.kucoin.center/futures/#get-position-list](https://docs.kucoin.center/futures/#get-position-list)  
 </summary>
 <p>
@@ -248,6 +258,7 @@ Task<WebCallResult<IEnumerable<KucoinPosition>>> GetPositionsAsync([Optional] Ca
 <details>
 <summary>
 <b>GetTransactionHistoryAsync</b>  
+
 [https://docs.kucoin.center/futures/#get-transaction-history](https://docs.kucoin.center/futures/#get-transaction-history)  
 </summary>
 <p>
@@ -277,6 +288,7 @@ Task<WebCallResult<KucoinPaginatedSlider<KucoinAccountTransaction>>> GetTransact
 <details>
 <summary>
 <b>GetTransferToMainAccountHistoryAsync</b>  
+
 [https://docs.kucoin.center/futures/#get-transfer-out-request-records-2](https://docs.kucoin.center/futures/#get-transfer-out-request-records-2)  
 </summary>
 <p>
@@ -304,6 +316,7 @@ Task<WebCallResult<KucoinPaginated<KucoinTransfer>>> GetTransferToMainAccountHis
 <details>
 <summary>
 <b>GetWithdrawalLimitAsync</b>  
+
 [https://docs.kucoin.center/futures/#get-withdrawal-limit](https://docs.kucoin.center/futures/#get-withdrawal-limit)  
 </summary>
 <p>
@@ -327,6 +340,7 @@ Task<WebCallResult<KucoinFuturesWithdrawalQuota>> GetWithdrawalLimitAsync(string
 <details>
 <summary>
 <b>GetWithdrawHistoryAsync</b>  
+
 [https://docs.kucoin.center/futures/#get-withdrawal-list](https://docs.kucoin.center/futures/#get-withdrawal-list)  
 </summary>
 <p>
@@ -355,6 +369,7 @@ Task<WebCallResult<KucoinPaginated<KucoinWithdrawal>>> GetWithdrawHistoryAsync([
 <details>
 <summary>
 <b>ToggleAutoDepositMarginAsync</b>  
+
 [https://docs.kucoin.center/futures/#enable-disable-of-auto-deposit-margin](https://docs.kucoin.center/futures/#enable-disable-of-auto-deposit-margin)  
 </summary>
 <p>
@@ -379,6 +394,7 @@ Task<WebCallResult> ToggleAutoDepositMarginAsync(string symbol, bool enabled, [O
 <details>
 <summary>
 <b>TransferToMainAccountAsync</b>  
+
 [https://docs.kucoin.center/futures/#transfer-funds-to-kucoin-main-account-2](https://docs.kucoin.center/futures/#transfer-funds-to-kucoin-main-account-2)  
 </summary>
 <p>
@@ -404,6 +420,7 @@ Task<WebCallResult<KucoinTransferResult>> TransferToMainAccountAsync(string asse
 <details>
 <summary>
 <b>WithdrawAsync</b>  
+
 [https://docs.kucoin.center/futures/#withdraw-funds](https://docs.kucoin.center/futures/#withdraw-funds)  
 </summary>
 <p>

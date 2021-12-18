@@ -7,6 +7,7 @@
 <details>
 <summary>
 <b>CancelAllOrdersAsync</b>  
+
 [https://docs.kucoin.com/#cancel-all-orders](https://docs.kucoin.com/#cancel-all-orders)  
 </summary>
 <p>
@@ -30,6 +31,7 @@ Task<WebCallResult<KucoinCanceledOrders>> CancelAllOrdersAsync([Optional] string
 <details>
 <summary>
 <b>CancelOrderAsync</b>  
+
 [https://docs.kucoin.com/#cancel-an-order](https://docs.kucoin.com/#cancel-an-order)  
 </summary>
 <p>
@@ -53,6 +55,7 @@ Task<WebCallResult<KucoinCanceledOrders>> CancelOrderAsync(string orderId, [Opti
 <details>
 <summary>
 <b>CancelOrderByClientOrderIdAsync</b>  
+
 [https://docs.kucoin.com/#cancel-single-order-by-clientoid](https://docs.kucoin.com/#cancel-single-order-by-clientoid)  
 </summary>
 <p>
@@ -76,6 +79,7 @@ Task<WebCallResult<KucoinCanceledOrder>> CancelOrderByClientOrderIdAsync(string 
 <details>
 <summary>
 <b>CancelStopOrderAsync</b>  
+
 [https://docs.kucoin.com/#cancel-an-order-2](https://docs.kucoin.com/#cancel-an-order-2)  
 </summary>
 <p>
@@ -99,6 +103,7 @@ Task<WebCallResult<KucoinCanceledOrders>> CancelStopOrderAsync(string orderId, [
 <details>
 <summary>
 <b>CancelStopOrderByClientOrderIdAsync</b>  
+
 [https://docs.kucoin.com/#cancel-single-order-by-clientoid-2](https://docs.kucoin.com/#cancel-single-order-by-clientoid-2)  
 </summary>
 <p>
@@ -122,6 +127,7 @@ Task<WebCallResult<KucoinCanceledOrder>> CancelStopOrderByClientOrderIdAsync(str
 <details>
 <summary>
 <b>CancelStopOrdersAsync</b>  
+
 [https://docs.kucoin.com/#cancel-orders](https://docs.kucoin.com/#cancel-orders)  
 </summary>
 <p>
@@ -147,6 +153,7 @@ Task<WebCallResult<KucoinCanceledOrders>> CancelStopOrdersAsync([Optional] strin
 <details>
 <summary>
 <b>GetBorrowOrderAsync</b>  
+
 [https://docs.kucoin.com/#get-borrow-order](https://docs.kucoin.com/#get-borrow-order)  
 </summary>
 <p>
@@ -170,6 +177,7 @@ Task<WebCallResult<KucoinBorrowOrder>> GetBorrowOrderAsync(string orderId, [Opti
 <details>
 <summary>
 <b>GetHistoricalOrdersAsync</b>  
+
 [https://docs.kucoin.com/#get-v1-historical-orders-list](https://docs.kucoin.com/#get-v1-historical-orders-list)  
 </summary>
 <p>
@@ -198,6 +206,7 @@ Task<WebCallResult<KucoinPaginated<KucoinHistoricalOrder>>> GetHistoricalOrdersA
 <details>
 <summary>
 <b>GetOrderAsync</b>  
+
 [https://docs.kucoin.com/#get-an-order](https://docs.kucoin.com/#get-an-order)  
 </summary>
 <p>
@@ -221,6 +230,7 @@ Task<WebCallResult<KucoinOrder>> GetOrderAsync(string orderId, [Optional] Cancel
 <details>
 <summary>
 <b>GetOrderByClientOrderIdAsync</b>  
+
 [https://docs.kucoin.com/#get-single-active-order-by-clientoid](https://docs.kucoin.com/#get-single-active-order-by-clientoid)  
 </summary>
 <p>
@@ -244,6 +254,7 @@ Task<WebCallResult<KucoinOrder>> GetOrderByClientOrderIdAsync(string clientOrder
 <details>
 <summary>
 <b>GetOrdersAsync</b>  
+
 [https://docs.kucoin.com/#list-orders](https://docs.kucoin.com/#list-orders)  
 </summary>
 <p>
@@ -274,6 +285,7 @@ Task<WebCallResult<KucoinPaginated<KucoinOrder>>> GetOrdersAsync([Optional] stri
 <details>
 <summary>
 <b>GetRecentOrdersAsync</b>  
+
 [https://docs.kucoin.com/#get-v1-historical-orders-list](https://docs.kucoin.com/#get-v1-historical-orders-list)  
 </summary>
 <p>
@@ -296,6 +308,7 @@ Task<WebCallResult<IEnumerable<KucoinOrder>>> GetRecentOrdersAsync([Optional] Ca
 <details>
 <summary>
 <b>GetRecentUserTradesAsync</b>  
+
 [https://docs.kucoin.com/#recent-fills](https://docs.kucoin.com/#recent-fills)  
 </summary>
 <p>
@@ -318,6 +331,7 @@ Task<WebCallResult<IEnumerable<KucoinUserTrade>>> GetRecentUserTradesAsync([Opti
 <details>
 <summary>
 <b>GetStopOrderAsync</b>  
+
 [https://docs.kucoin.com/#get-single-order-info](https://docs.kucoin.com/#get-single-order-info)  
 </summary>
 <p>
@@ -341,6 +355,7 @@ Task<WebCallResult<KucoinStopOrder>> GetStopOrderAsync(string orderId, [Optional
 <details>
 <summary>
 <b>GetStopOrderByClientOrderIdAsync</b>  
+
 [https://docs.kucoin.com/#get-single-order-by-clientoid](https://docs.kucoin.com/#get-single-order-by-clientoid)  
 </summary>
 <p>
@@ -364,6 +379,7 @@ Task<WebCallResult<IEnumerable<KucoinStopOrder>>> GetStopOrderByClientOrderIdAsy
 <details>
 <summary>
 <b>GetStopOrdersAsync</b>  
+
 [https://docs.kucoin.com/#list-stop-orders](https://docs.kucoin.com/#list-stop-orders)  
 </summary>
 <p>
@@ -396,6 +412,7 @@ Task<WebCallResult<KucoinPaginated<KucoinStopOrder>>> GetStopOrdersAsync([Option
 <details>
 <summary>
 <b>GetUserTradesAsync</b>  
+
 [https://docs.kucoin.com/#list-fills](https://docs.kucoin.com/#list-fills)  
 </summary>
 <p>
@@ -426,6 +443,7 @@ Task<WebCallResult<KucoinPaginated<KucoinUserTrade>>> GetUserTradesAsync([Option
 <details>
 <summary>
 <b>PlaceBorrowOrderAsync</b>  
+
 [https://docs.kucoin.com/#post-borrow-order](https://docs.kucoin.com/#post-borrow-order)  
 </summary>
 <p>
@@ -453,6 +471,7 @@ Task<WebCallResult<KucoinNewBorrowOrder>> PlaceBorrowOrderAsync(string asset, Bo
 <details>
 <summary>
 <b>PlaceMarginOrderAsync</b>  
+
 [https://docs.kucoin.com/#place-a-margin-order](https://docs.kucoin.com/#place-a-margin-order)  
 </summary>
 <p>
@@ -492,6 +511,7 @@ Task<WebCallResult<KucoinNewMarginOrder>> PlaceMarginOrderAsync(string symbol, O
 <details>
 <summary>
 <b>PlaceOrderAsync</b>  
+
 [https://docs.kucoin.com/#place-a-new-order](https://docs.kucoin.com/#place-a-new-order)  
 </summary>
 <p>
@@ -529,6 +549,7 @@ Task<WebCallResult<KucoinNewOrder>> PlaceOrderAsync(string symbol, OrderSide sid
 <details>
 <summary>
 <b>PlaceStopOrderAsync</b>  
+
 [https://docs.kucoin.com/#place-a-new-order-2](https://docs.kucoin.com/#place-a-new-order-2)  
 </summary>
 <p>
@@ -569,6 +590,7 @@ Task<WebCallResult<KucoinNewOrder>> PlaceStopOrderAsync(string symbol, OrderSide
 <details>
 <summary>
 <b>RepaySingleBorrowOrderAsync</b>  
+
 [https://docs.kucoin.com/#repay-a-single-order](https://docs.kucoin.com/#repay-a-single-order)  
 </summary>
 <p>

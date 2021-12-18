@@ -7,6 +7,7 @@
 <details>
 <summary>
 <b>SubscribeTo24HourSnapshotUpdatesAsync</b>  
+
 [https://docs.kucoin.cloud/futures/#transaction-statistics-timer-event](https://docs.kucoin.cloud/futures/#transaction-statistics-timer-event)  
 </summary>
 <p>
@@ -31,6 +32,7 @@ Task<CallResult<UpdateSubscription>> SubscribeTo24HourSnapshotUpdatesAsync(strin
 <details>
 <summary>
 <b>SubscribeToBalanceUpdatesAsync</b>  
+
 [https://docs.kucoin.cloud/futures/#account-balance-events](https://docs.kucoin.cloud/futures/#account-balance-events)  
 </summary>
 <p>
@@ -56,6 +58,7 @@ Task<CallResult<UpdateSubscription>> SubscribeToBalanceUpdatesAsync(Action<DataE
 <details>
 <summary>
 <b>SubscribeToMarketUpdatesAsync</b>  
+
 [https://docs.kucoin.cloud/futures/#contract-market-data](https://docs.kucoin.cloud/futures/#contract-market-data)  
 </summary>
 <p>
@@ -81,6 +84,7 @@ Task<CallResult<UpdateSubscription>> SubscribeToMarketUpdatesAsync(string symbol
 <details>
 <summary>
 <b>SubscribeToOrderBookUpdatesAsync</b>  
+
 [https://docs.kucoin.cloud/futures/#level-2-market-data](https://docs.kucoin.cloud/futures/#level-2-market-data)  
 </summary>
 <p>
@@ -105,6 +109,7 @@ Task<CallResult<UpdateSubscription>> SubscribeToOrderBookUpdatesAsync(string sym
 <details>
 <summary>
 <b>SubscribeToOrderUpdatesAsync</b>  
+
 [https://docs.kucoin.cloud/futures/#trade-orders](https://docs.kucoin.cloud/futures/#trade-orders)  
 </summary>
 <p>
@@ -129,7 +134,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToOrderUpdatesAsync(string? symbol
 <details>
 <summary>
 <b>SubscribeToPartialOrderBookUpdatesAsync</b>  
+
 [https://docs.kucoin.cloud/futures/#message-channel-for-the-5-best-ask-bid-full-data-of-level-2](https://docs.kucoin.cloud/futures/#message-channel-for-the-5-best-ask-bid-full-data-of-level-2)  
+
 [https://docs.kucoin.cloud/futures/#message-channel-for-the-50-best-ask-bid-full-data-of-level-2](https://docs.kucoin.cloud/futures/#message-channel-for-the-50-best-ask-bid-full-data-of-level-2)  
 </summary>
 <p>
@@ -155,6 +162,7 @@ Task<CallResult<UpdateSubscription>> SubscribeToPartialOrderBookUpdatesAsync(str
 <details>
 <summary>
 <b>SubscribeToPositionUpdatesAsync</b>  
+
 [https://docs.kucoin.cloud/futures/#position-change-events](https://docs.kucoin.cloud/futures/#position-change-events)  
 </summary>
 <p>
@@ -182,6 +190,7 @@ Task<CallResult<UpdateSubscription>> SubscribeToPositionUpdatesAsync(string symb
 <details>
 <summary>
 <b>SubscribeToStopOrderUpdatesAsync</b>  
+
 [https://docs.kucoin.cloud/futures/#stop-order-lifecycle-event](https://docs.kucoin.cloud/futures/#stop-order-lifecycle-event)  
 </summary>
 <p>
@@ -205,6 +214,7 @@ Task<CallResult<UpdateSubscription>> SubscribeToStopOrderUpdatesAsync(Action<Dat
 <details>
 <summary>
 <b>SubscribeToSystemAnnouncementsAsync</b>  
+
 [https://docs.kucoin.cloud/futures/#system-annoucements](https://docs.kucoin.cloud/futures/#system-annoucements)  
 </summary>
 <p>
@@ -228,6 +238,7 @@ Task<CallResult<UpdateSubscription>> SubscribeToSystemAnnouncementsAsync(Action<
 <details>
 <summary>
 <b>SubscribeToTickerUpdatesAsync</b>  
+
 [https://docs.kucoin.cloud/futures/#get-real-time-symbol-ticker](https://docs.kucoin.cloud/futures/#get-real-time-symbol-ticker)  
 </summary>
 <p>
@@ -252,6 +263,7 @@ Task<CallResult<UpdateSubscription>> SubscribeToTickerUpdatesAsync(string symbol
 <details>
 <summary>
 <b>SubscribeToTradeUpdatesAsync</b>  
+
 [https://docs.kucoin.cloud/futures/#execution-data](https://docs.kucoin.cloud/futures/#execution-data)  
 </summary>
 <p>

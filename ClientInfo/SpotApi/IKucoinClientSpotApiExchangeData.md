@@ -7,6 +7,7 @@
 <details>
 <summary>
 <b>Get24HourStatsAsync</b>  
+
 [https://docs.kucoin.com/#get-24hr-stats](https://docs.kucoin.com/#get-24hr-stats)  
 </summary>
 <p>
@@ -30,6 +31,7 @@ Task<WebCallResult<Kucoin24HourStat>> Get24HourStatsAsync(string symbol, [Option
 <details>
 <summary>
 <b>GetAggregatedFullOrderBookAsync</b>  
+
 [https://docs.kucoin.com/#get-full-order-book-aggregated](https://docs.kucoin.com/#get-full-order-book-aggregated)  
 </summary>
 <p>
@@ -53,6 +55,7 @@ Task<WebCallResult<KucoinOrderBook>> GetAggregatedFullOrderBookAsync(string symb
 <details>
 <summary>
 <b>GetAggregatedPartialOrderBookAsync</b>  
+
 [https://docs.kucoin.com/#get-part-order-book-aggregated](https://docs.kucoin.com/#get-part-order-book-aggregated)  
 </summary>
 <p>
@@ -77,6 +80,7 @@ Task<WebCallResult<KucoinOrderBook>> GetAggregatedPartialOrderBookAsync(string s
 <details>
 <summary>
 <b>GetAssetAsync</b>  
+
 [https://docs.kucoin.com/#get-currency-detail](https://docs.kucoin.com/#get-currency-detail)  
 </summary>
 <p>
@@ -100,6 +104,7 @@ Task<WebCallResult<KucoinAsset>> GetAssetAsync(string asset, [Optional] Cancella
 <details>
 <summary>
 <b>GetAssetsAsync</b>  
+
 [https://docs.kucoin.com/#get-currencies](https://docs.kucoin.com/#get-currencies)  
 </summary>
 <p>
@@ -122,6 +127,7 @@ Task<WebCallResult<IEnumerable<KucoinAsset>>> GetAssetsAsync([Optional] Cancella
 <details>
 <summary>
 <b>GetFiatPricesAsync</b>  
+
 [https://docs.kucoin.com/#get-fiat-price](https://docs.kucoin.com/#get-fiat-price)  
 </summary>
 <p>
@@ -146,6 +152,7 @@ Task<WebCallResult<Dictionary<string, decimal>>> GetFiatPricesAsync([Optional] s
 <details>
 <summary>
 <b>GetKlinesAsync</b>  
+
 [https://docs.kucoin.com/#get-klines](https://docs.kucoin.com/#get-klines)  
 </summary>
 <p>
@@ -172,6 +179,7 @@ Task<WebCallResult<IEnumerable<KucoinKline>>> GetKlinesAsync(string symbol, Klin
 <details>
 <summary>
 <b>GetMarketsAsync</b>  
+
 [https://docs.kucoin.com/#get-market-list](https://docs.kucoin.com/#get-market-list)  
 </summary>
 <p>
@@ -216,6 +224,7 @@ Task<WebCallResult<KucoinFullOrderBook>> GetOrderBookAsync(string symbol, [Optio
 <details>
 <summary>
 <b>GetServerTimeAsync</b>  
+
 [https://docs.kucoin.com/#server-time](https://docs.kucoin.com/#server-time)  
 </summary>
 <p>
@@ -238,6 +247,7 @@ Task<WebCallResult<DateTime>> GetServerTimeAsync([Optional] CancellationToken ct
 <details>
 <summary>
 <b>GetSymbolsAsync</b>  
+
 [https://docs.kucoin.com/#get-symbols-list](https://docs.kucoin.com/#get-symbols-list)  
 </summary>
 <p>
@@ -261,6 +271,7 @@ Task<WebCallResult<IEnumerable<KucoinSymbol>>> GetSymbolsAsync([Optional] string
 <details>
 <summary>
 <b>GetTickerAsync</b>  
+
 [https://docs.kucoin.com/#get-ticker](https://docs.kucoin.com/#get-ticker)  
 </summary>
 <p>
@@ -284,6 +295,7 @@ Task<WebCallResult<KucoinTick>> GetTickerAsync(string symbol, [Optional] Cancell
 <details>
 <summary>
 <b>GetTickersAsync</b>  
+
 [https://docs.kucoin.com/#get-all-tickers](https://docs.kucoin.com/#get-all-tickers)  
 </summary>
 <p>
@@ -306,6 +318,7 @@ Task<WebCallResult<KucoinTicks>> GetTickersAsync([Optional] CancellationToken ct
 <details>
 <summary>
 <b>GetTradeHistoryAsync</b>  
+
 [https://docs.kucoin.com/#get-trade-histories](https://docs.kucoin.com/#get-trade-histories)  
 </summary>
 <p>
