@@ -11,10 +11,10 @@ API documentation
 <blockquote>
 
 
-* [IKucoinClient](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClient)  
+[IKucoinClient](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClient)  
 
 
-* [IKucoinSocketClient](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinSocketClient)  
+[IKucoinSocketClient](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinSocketClient)  
 
 <details>
 <summary>
@@ -22,19 +22,19 @@ FuturesApi
 </summary>
 <blockquote>
 
-* [IKucoinClientFuturesApi](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientFuturesApi)  
+[IKucoinClientFuturesApi](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientFuturesApi)  
 
 
-* [IKucoinClientFuturesApiAccount](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientFuturesApiAccount)  
+[IKucoinClientFuturesApiAccount](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientFuturesApiAccount)  
 
 
-* [IKucoinClientFuturesApiExchangeData](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientFuturesApiExchangeData)  
+[IKucoinClientFuturesApiExchangeData](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientFuturesApiExchangeData)  
 
 
-* [IKucoinClientFuturesApiTrading](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientFuturesApiTrading)  
+[IKucoinClientFuturesApiTrading](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientFuturesApiTrading)  
 
 
-* [IKucoinSocketClientFuturesStreams](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinSocketClientFuturesStreams)  
+[IKucoinSocketClientFuturesStreams](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinSocketClientFuturesStreams)  
 
 </blockquote>
 </details>
@@ -44,19 +44,19 @@ SpotApi
 </summary>
 <blockquote>
 
-* [IKucoinClientSpotApi](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientSpotApi)  
+[IKucoinClientSpotApi](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientSpotApi)  
 
 
-* [IKucoinClientSpotApiAccount](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientSpotApiAccount)  
+[IKucoinClientSpotApiAccount](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientSpotApiAccount)  
 
 
-* [IKucoinClientSpotApiExchangeData](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientSpotApiExchangeData)  
+[IKucoinClientSpotApiExchangeData](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientSpotApiExchangeData)  
 
 
-* [IKucoinClientSpotApiTrading](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientSpotApiTrading)  
+[IKucoinClientSpotApiTrading](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientSpotApiTrading)  
 
 
-* [IKucoinSocketClientSpotStreams](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinSocketClientSpotStreams)  
+[IKucoinSocketClientSpotStreams](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinSocketClientSpotStreams)  
 
 </blockquote>
 </details>
