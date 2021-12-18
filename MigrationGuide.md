@@ -106,7 +106,7 @@ Task<WebCallResult<KucoinNewOrder>> PlaceOrderAsync(
 ````
 *V4*  
 ````C#
-public async Task<WebCallResult<KucoinNewOrder>> PlaceOrderAsync(
+async Task<WebCallResult<KucoinNewOrder>> PlaceOrderAsync(
             string symbol,
             OrderSide side,
             NewOrderType type,

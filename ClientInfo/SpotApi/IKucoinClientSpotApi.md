@@ -1,4 +1,4 @@
-### IKucoinClientSpotApi
+*[generated documentation]*
 *Spot API endpoints*
   
 ***

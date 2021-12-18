@@ -1,4 +1,4 @@
-### IKucoinClientFuturesApiExchangeData
+*[generated documentation]*
 *Kucoin Futures exchange data endpoints. Exchange data includes market data (tickers, order books, etc) and system status.*
   
 

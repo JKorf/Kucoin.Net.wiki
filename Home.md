@@ -4,6 +4,6 @@ This library is based on the CryptoExchange.Net base library. Usages/configurati
 
 [Rest Api documentation](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClient)
 
-[Websocket Api documentation](https://github.com/JKorf/Kucoin.Net/wiki/IWebsocketKucoinClient)
+[Websocket Api documentation](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinSocketClient)
 
 [Migrating from V3.x to V4](https://github.com/JKorf/Kucoin.Net/wiki/MigrationGuide)

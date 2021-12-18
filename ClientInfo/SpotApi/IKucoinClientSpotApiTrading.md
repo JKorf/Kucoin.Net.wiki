@@ -1,4 +1,4 @@
-### IKucoinClientSpotApiTrading
+*[generated documentation]*
 *Kucoin Spot trading endpoints, placing and mananging orders.*
   
 

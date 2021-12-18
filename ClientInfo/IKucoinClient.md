@@ -1,4 +1,4 @@
-### IKucoinClient
+*[generated documentation]*
 *Client for accessing the Kucoin Spot API.*
   
 ***

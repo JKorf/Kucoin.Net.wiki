@@ -6,7 +6,7 @@
 
 <details>
 <summary>
-Client details
+API documentation
 </summary>
 <p>
 

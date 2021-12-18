@@ -1,4 +1,4 @@
-### IKucoinSocketClientFuturesStreams
+*[generated documentation]*
 *Futures streams*
   
 

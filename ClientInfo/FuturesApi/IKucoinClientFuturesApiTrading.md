@@ -1,4 +1,4 @@
-### IKucoinClientFuturesApiTrading
+*[generated documentation]*
 *Kucoin Futures trading endpoints, placing and mananging orders.*
   
 

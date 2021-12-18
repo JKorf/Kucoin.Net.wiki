@@ -1,4 +1,4 @@
-### IKucoinSocketClientSpotStreams
+*[generated documentation]*
 *Spot streams*
   
 
