@@ -1,8 +1,8 @@
-* [Home](https://github.com/JKorf/Kucoin.Net/wiki/Home)  
+[Home](https://github.com/JKorf/Kucoin.Net/wiki/Home)  
 
-* [MigrationGuide](https://github.com/JKorf/Kucoin.Net/wiki/MigrationGuide)  
+[MigrationGuide](https://github.com/JKorf/Kucoin.Net/wiki/MigrationGuide)  
 
-* [Usage](https://github.com/JKorf/Kucoin.Net/wiki/Usage)  
+[Usage](https://github.com/JKorf/Kucoin.Net/wiki/Usage)  
 
 <details>
 <summary>

@@ -43,7 +43,12 @@ More info on the specific options can be found on the [CryptoExchange.Net wiki](
 ## Usage
 Make sure to read the [CryptoExchange.Net wiki](https://github.com/JKorf/CryptoExchange.Net/wiki/Clients#processing-request-responses) on processing responses.
 
-### Spot API
+<Details>
+<Summary>
+<b>Spot API</b>
+
+</Summary>
+<BlockQuote>
 
 #### Get market data
 ````C#
@@ -137,7 +142,15 @@ data =>
 	// Handle match updates
 });
 ````
+</BlockQuote>
+</Details>
 
+<Details>
+<Summary>
+<b>Futures API</b>
+
+</Summary>
+<BlockQuote>
 
 ### Futures API
 
@@ -216,4 +229,5 @@ kucoinSocketClient.FuturesStreams.SubscribeToPositionUpdatesAsync("XBTUSDM",
 					// Handle risk adjust update
                 });
 ````
-
+</BlockQuote>
+</Details>
