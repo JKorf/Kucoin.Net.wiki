@@ -152,8 +152,6 @@ data =>
 </Summary>
 <BlockQuote>
 
-### Futures API
-
 #### Get market data
 ````C#
  // Getting info on all contracts
