@@ -71,6 +71,7 @@ var trades = await kucoinClient.SpotApi.Trading.GetUserTradesAsync();
 ````
 
 ### Enum names
+`Kucoin` prefixes have been removed  
 *V3*  
 `KucoinOrderSide, KucoinKlineInterval`, etc  
 
