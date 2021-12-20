@@ -2,6 +2,16 @@ There are a decent amount of breaking changes when moving from version 3.x.x to 
 Most endpoints are now available under a slightly different name or path, and most data models have remained the same, barring a few renames.
 In this document most changes will be described. If you have any other questions or issues when updating, feel free to open an issue.
 
+### Namespaces
+There are a few namespace changes:  
+|Type|Old|New|
+|----|---|---|
+|Enums|`Kucoin.Net.Objects`|`Kucoin.Net.Enums`  |
+|Clients|`Kucoin.Net`|`Kucoin.Net.Clients`  |
+|Client interfaces|`Kucoin.Net.Interfaces`|`Kucoin.Net.Interfaces.Clients`  |
+|Objects|`Kucoin.Net.Objects`|`Kucoin.Net.Objects.Models`  |
+|SymbolOrderBook|`Kucoin.Net`|`Kucoin.Net.SymbolOrderBooks`|
+
 ### Client options
 *V3*
 ````C#
@@ -69,14 +79,16 @@ var trades = await kucoinClient.SpotApi.Trading.GetUserTradesAsync();
 
 ### Definitions
 Some names have been changed to a common definition. This includes where the name is part of a bigger name  
-`Currency` -> `Asset`, includes `BaseCurreny` -> `BaseAsset`, `SettlementCurrency` -> `SettlementAsset`, `GetCurrenciesAsync()` -> `GetAssetsAsync()` etc  
-`Size/Amount` -> `Quantity`, includes `WithdrawMinSize` -> `WithdrawMinQuantity`  
-`Open/High/Low/Close` -> `OpenPrice/HighPrice/LowPrice/ClosePrice`  
-`kline.StartTime` -> `kline.OpenTime`  
-`BestAsk/BestBid` -> `BestAskPrice/BestBidPrice`  
-`VolumeValue` -> `QuoteVolume`  
-`DealQuantity`  -> `QuantityFilled`  
-`Chain` -> `Network`  
+|Old|New||
+|----|---|---|
+|`Currency`|`Asset`|`GetCurrenciesAsync` -> `GetAssetsAsync`|
+|`Size/Amount`|`Quantity`|`WithdrawMinSize` -> `WithdrawMinQuantity` |
+|`Open/High/Low/Close`|`OpenPrice/HighPrice/LowPrice/ClosePrice`||
+|`kline.StartTime`|`kline.OpenTime`||
+|`BestAsk/BestBid`|`BestAskPrice/BestBidPrice`||
+|`VolumeValue`|`QuoteVolume`||
+|`DealQuantity`|`QuantityFilled`||
+|`Chain`|`Network`||
 
 Some names have slightly changed to be consistent across different libraries   
 `RemainingQuantity` -> `QuantityRemaining`  

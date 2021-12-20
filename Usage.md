@@ -34,7 +34,7 @@ var kucoinClient = new KucoinClient(new KucoinClientOptions()
 Alternatively, options can be provided before creating clients by using `SetDefaultOptions`:
 ````C#
 KucoinClient.SetDefaultOptions(new KucoinClientOptions{
-	// Set options here for this client
+	// Set options here for all new clients
 });
 var kucoinClient = new KucoinClient();
 ````
