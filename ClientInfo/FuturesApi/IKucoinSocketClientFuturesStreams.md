@@ -1,3 +1,5 @@
+### IKucoinSocketClientFuturesStreams
+`KucoinClient > FuturesApi > FuturesStreams`  
 *[generated documentation]*  
 *Futures streams*
   

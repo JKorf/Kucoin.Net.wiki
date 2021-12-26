@@ -1,3 +1,5 @@
+### IKucoinClientFuturesApi
+`KucoinClient > FuturesApi `  
 *[generated documentation]*  
 *Client for accessing the Kucoin Futures API.*
   

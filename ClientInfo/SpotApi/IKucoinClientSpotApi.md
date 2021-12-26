@@ -1,3 +1,5 @@
+### IKucoinClientSpotApi
+`KucoinClient > SpotApi `  
 *[generated documentation]*  
 *Spot API endpoints*
   

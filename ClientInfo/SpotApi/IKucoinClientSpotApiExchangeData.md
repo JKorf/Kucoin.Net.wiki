@@ -1,3 +1,5 @@
+### IKucoinClientSpotApiExchangeData
+`KucoinClient > SpotApi > ExchangeData`  
 *[generated documentation]*  
 *Kucoin Spot exchange data endpoints. Exchange data includes market data (tickers, order books, etc) and system status.*
   
