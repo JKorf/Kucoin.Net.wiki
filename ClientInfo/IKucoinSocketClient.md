@@ -1,4 +1,3 @@
-### IKucoinSocketClient
 *[generated documentation]*  
 *Client for accessing the Kucoin websocket API.*
   

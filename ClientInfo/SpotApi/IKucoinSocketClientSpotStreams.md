@@ -1,6 +1,5 @@
-### IKucoinSocketClientSpotStreams
-`KucoinClient > SpotApi > SpotStreams`  
 *[generated documentation]*  
+`KucoinClient > SpotApi > SpotStreams`  
 *Spot streams*
   
 

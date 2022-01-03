@@ -1,6 +1,5 @@
-### IKucoinClientFuturesApiAccount
-`KucoinClient > FuturesApi > Account`  
 *[generated documentation]*  
+`KucoinClient > FuturesApi > Account`  
 *Kucoin Futures account endpoints. Account endpoints include balance info, withdraw/deposit info and requesting and account settings*
   
 

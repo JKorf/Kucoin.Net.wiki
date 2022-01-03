@@ -1,6 +1,5 @@
-### IKucoinClientFuturesApiTrading
-`KucoinClient > FuturesApi > Trading`  
 *[generated documentation]*  
+`KucoinClient > FuturesApi > Trading`  
 *Kucoin Futures trading endpoints, placing and mananging orders.*
   
 

@@ -1,8 +1,10 @@
-### IKucoinClientSpotApi
-`KucoinClient > SpotApi `  
 *[generated documentation]*  
+`KucoinClient > SpotApi `  
 *Spot API endpoints*
   
+***
+*Get the ISpotClient for this client. This is a common interface which allows for some basic operations without knowing any details of the exchange.*  
+**ISpotClient ComonSpotClient { get; }**  
 ***
 *Endpoints related to account settings, info or actions*  
 **[IKucoinClientSpotApiAccount](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientSpotApiAccount) Account { get; }**  

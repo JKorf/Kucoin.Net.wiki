@@ -1,6 +1,5 @@
-### IKucoinClientSpotApiAccount
-`KucoinClient > SpotApi > Account`  
 *[generated documentation]*  
+`KucoinClient > SpotApi > Account`  
 *Kucoin Spot account endpoints. Account endpoints include balance info, withdraw/deposit info and requesting and account settings*
   
 
