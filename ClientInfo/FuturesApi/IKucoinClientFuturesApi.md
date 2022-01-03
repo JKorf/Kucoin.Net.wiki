@@ -3,11 +3,11 @@
 *Client for accessing the Kucoin Futures API.*
   
 ***
-*Endpoints related to account settings, info or actions*  
-**[IKucoinClientFuturesApiAccount](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientFuturesApiAccount) Account { get; }**  
-***
 *Get the IFuturesClient for this client. This is a common interface which allows for some basic operations without knowing any details of the exchange.*  
 **IFuturesClient ComonFuturesClient { get; }**  
+***
+*Endpoints related to account settings, info or actions*  
+**[IKucoinClientFuturesApiAccount](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientFuturesApiAccount) Account { get; }**  
 ***
 *Endpoints related to retrieving market and system data*  
 **[IKucoinClientFuturesApiExchangeData](https://github.com/JKorf/Kucoin.Net/wiki/IKucoinClientFuturesApiExchangeData) ExchangeData { get; }**  
